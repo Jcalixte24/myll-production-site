@@ -77,7 +77,7 @@
     if (!trait.length) { c.strokeStyle = '#ffa300'; c.lineWidth = 6; c.beginPath(); c.moveTo(0, H / 2); c.lineTo(W, H / 2); c.stroke(); return; }
     c.strokeStyle = '#ffa300'; c.lineWidth = 7; c.lineCap = c.lineJoin = 'round'; c.beginPath();
     trait.forEach(function (p, i) { if (i) c.lineTo(p.x, p.y); else c.moveTo(p.x, p.y); }); c.stroke();
-    melodie.forEach(function (m, i) { c.beginPath(); c.arc(m.x, m.y, i === actif ? 19 : 11, 0, 6.283); c.fillStyle = i === actif ? '#ffa300' : '#0a080a'; c.fill(); });
+    melodie.forEach(function (m, i) { c.beginPath(); c.arc(m.x, m.y, i === actif ? 19 : 11, 0, 6.283); c.fillStyle = i === actif ? '#ffa300' : '#f3ede2'; c.fill(); });
   }
   function pos(e) { var r = d.getBoundingClientRect(); return { x: e.clientX - r.left, y: Math.max(0, Math.min(r.height, e.clientY - r.top)) }; }
   d.addEventListener('pointerdown', function (e) { trace = true; trait = [pos(e)]; melodie = []; d.setPointerCapture(e.pointerId); Son.pret(); peint(-1); });

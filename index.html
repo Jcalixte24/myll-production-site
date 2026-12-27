@@ -7,7 +7,7 @@
 <meta name="description" content="MYLL Production, maison de production audio à Abidjan : musique à l’image, identités sonores, publicités, mixage et projets culturels.">
 <meta property="og:title" content="MYLL Production — Music to stand out">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#fcfbfc">
+<meta name="theme-color" content="#0b0907">
 <link rel="icon" href="logos/myll-production.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,13 +15,14 @@
 <link rel="stylesheet" href="assets/corde.css">
 <link rel="stylesheet" href="assets/relief.css">
 <link rel="stylesheet" href="assets/pages.css">
+<link rel="stylesheet" href="assets/nuit.css">
 <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head>
 <body>
 <a class="skip" href="#image">Aller au contenu</a>
 
 <header class="tete">
-  <a class="marque" href="#accueil" aria-label="MYLL Production, haut de page"><img src="logos/myll-production.png" alt="MYLL Production" width="70" height="50"></a>
+  <a class="marque" href="#accueil" aria-label="MYLL Production, haut de page"><img src="logos/myll-production-blanc.png" alt="MYLL Production" width="70" height="50"></a>
   <nav aria-label="Étapes de la page"><span id="ou"></span><ol id="points">
     <li><a href="#image" data-nom="Image"></a></li><li><a href="#identite" data-nom="Identité"></a></li><li><a href="#publicite" data-nom="Publicité"></a></li><li><a href="#projets" data-nom="Projets"></a></li><li><a href="#production" data-nom="Production"></a></li><li><a href="#ambe" data-nom="Ambé Kélé"></a></li><li><a href="#contact" data-nom="Contact"></a></li>
   </ol></nav>
@@ -29,7 +30,7 @@
 
 <main>
 <section class="s accueil" id="accueil">
-  <div class="scene3d" id="scene3d"><img src="logos/myll-production.png" alt="MYLL Production"></div>
+  <div class="scene3d" id="scene3d"><img src="logos/myll-production-blanc.png" alt="MYLL Production"></div>
   <h1 class="titre" id="titre" aria-label="Music to stand out"></h1>
   <canvas class="corde" id="c-accueil" aria-hidden="true"></canvas>
   <ul class="perles" id="perles">
@@ -37,7 +38,7 @@
   </ul>
   <p class="aide" id="aide">Pincez la corde : les mots et le menu suivent.</p>
   <div class="actions"><button type="button" class="b" id="menu-b">Menu</button><button type="button" class="b plein" id="pres-b">▶ La présentation</button></div>
-  <div class="intro" id="intro"><video id="intro-v" src="video/logo.mp4" muted playsinline preload="auto" aria-label="Animation du logo MYLL Production"></video><button type="button" class="b" id="intro-passer">Passer</button></div>
+  <div class="intro noir" id="intro"><div class="porte"><p>Tirez la corde</p><canvas class="corde" id="c-porte" aria-hidden="true"></canvas><button type="button" class="b" id="porte-b">Tirer la corde</button></div><video id="intro-v" src="video/logo.mp4" muted playsinline preload="auto" aria-label="Animation du logo MYLL Production"></video><button type="button" class="b" id="intro-passer">Passer</button></div>
 </section>
 
 <div class="bande accueil-bande" aria-hidden="true"><div><span>Musique à l’image</span><i></i><span>Identité sonore</span><i></i><span>Publicité</span><i></i><span>Production</span><i></i><span>Culture</span><i></i><span>Musique à l’image</span><i></i><span>Identité sonore</span><i></i><span>Publicité</span><i></i><span>Production</span><i></i><span>Culture</span><i></i></div></div>
@@ -83,8 +84,8 @@
   <div class="maison">
     <svg viewBox="0 0 600 420" aria-hidden="true"><path d="M40 330L300 62L560 330M20 215L250 40M350 40L580 215M10 345H590M150 210V410M450 210V410" fill="none" stroke="#935623" stroke-width="30" stroke-linecap="round"/><circle cx="62" cy="120" r="17" fill="#3a0903"/><circle cx="538" cy="120" r="17" fill="#3a0903"/></svg>
     <h2><span>Ambé</span><span>Kélé</span></h2>
-    <p>Nous sommes un.</p>
-    <button type="button" class="b plein" id="entrer">Entrer dans la maison</button>
+    <p>« Nous sommes un », en dioula. Résidence d’avril 2027.</p>
+    <div class="actions"><button type="button" class="b plein" id="entrer">Entrer dans la maison</button><a class="b" href="ambe-kele.html">Découvrir la résidence</a></div>
   </div>
   <div class="interieur" id="interieur">
     <img src="img/ambe-kele.jpg" alt="Visuel d’ambiance Ambé Kélé : des musiciens et une équipe de tournage traversent une maison" width="1920" height="872" loading="lazy">
@@ -107,10 +108,10 @@
 </section>
 
 <footer class="fin">
-  <div class="scene3d fin3d" id="scene3d-fin"><img src="logos/myll-production.png" alt="MYLL Production" loading="lazy"></div>
+  <div class="scene3d fin3d" id="scene3d-fin"><img src="logos/myll-production-blanc.png" alt="MYLL Production" loading="lazy"></div>
   <p class="slogan">Music to stand out</p>
   <p>Le son qui porte votre image.</p>
-  <nav aria-label="Pages du site"><a href="qui-sommes-nous.html">Qui sommes-nous ?</a><a href="services.html">Nos services</a><a href="services.html#culture">Culture &amp; formation (2027)</a><a href="projets.html">Nos projets</a><a href="banque-de-sons.html">Banque de sons</a><a href="ils-nous-ont-fait-confiance.html">Ils nous ont fait confiance</a><a href="contact.html">Contact</a></nav>
+  <nav aria-label="Pages du site"><a href="qui-sommes-nous.html">Qui sommes-nous ?</a><a href="services.html">Nos services</a><a href="services.html#culture">Culture &amp; formation (2027)</a><a href="projets.html">Nos projets</a><a href="ambe-kele.html">Ambé Kélé</a><a href="banque-de-sons.html">Banque de sons</a><a href="ils-nous-ont-fait-confiance.html">Ils nous ont fait confiance</a><a href="contact.html">Contact</a></nav>
   <small>© 2021–2026 MYLL Production · Abidjan</small>
 </footer>
 </main>

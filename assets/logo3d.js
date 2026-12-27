@@ -25,7 +25,7 @@ soleil.position.set(-300, 400, 500);
 const lueur = new THREE.PointLight(0xffa300, 60000, 1200);
 scene.add(soleil, lueur);
 
-const noir = new THREE.MeshStandardMaterial({ color: 0x141114, roughness: 0.2, metalness: 0.65 });
+const noir = new THREE.MeshStandardMaterial({ color: 0xf3ede2, roughness: 0.35, metalness: 0.25 });
 const or = new THREE.MeshStandardMaterial({ color: 0xf59a00, roughness: 0.38, metalness: 0.12, emissive: 0x6b3a00, envMapIntensity: 0.55 });
 
 const logo = new THREE.Group();
@@ -48,7 +48,7 @@ function piece(liste, matiere, profondeur, biseau, z) {
 /* « PRODUCTION » reste celui du fichier d'origine : net, sans retraitement */
 function mot() {
   const g = new THREE.Group();
-  new THREE.TextureLoader().load('logos/myll-production.png', (tex) => {
+  new THREE.TextureLoader().load('logos/myll-production-blanc.png', (tex) => {
     tex.colorSpace = THREE.SRGBColorSpace;
     tex.repeat.set(205 / 640, 38 / 461);
     tex.offset.set(352 / 640, 0);

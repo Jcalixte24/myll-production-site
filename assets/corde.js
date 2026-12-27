@@ -115,21 +115,33 @@ window.MyllCorde = (function () {
   function annonce() { window.MYLL_ENTRE = true; dispatchEvent(new Event('myll:entre')); }
   var intro = document.getElementById('intro'), video = document.getElementById('intro-v'), fait = false;
   function entre() {
-    if (fait) return; fait = true; intro.classList.add('parti'); annonce();
+    if (fait) return; fait = true; video.muted = true; intro.classList.add('parti'); annonce();
     lettres.forEach(function (s) { s.classList.add('tombe'); });
     setTimeout(function () { mesure(); corde.pince(26, 0.5); }, 650);
     setTimeout(function () { corde.pince(34, 0.5); menu(true); }, 1900);
     setTimeout(function () { lettres.forEach(function (s) { s.classList.remove('tombe'); }); mesure(); }, 1800);
   }
-  if (calme || location.hash) { intro.classList.add('parti'); fait = true; annonce(); if (calme) menu(true); }
+  var deja = false; try { deja = sessionStorage.getItem('entre') === '1'; } catch (e) {}
+  if (calme || location.hash || deja) { intro.classList.add('parti'); fait = true; annonce(); menu(true); }
   else {
-    video.addEventListener('timeupdate', function () { if (video.currentTime > 3.6) entre(); });
-    video.addEventListener('ended', entre);
-    video.addEventListener('error', entre);
-    var p = video.play(); if (p) p.catch(entre);
-    setTimeout(entre, 6500);
+    /* tout est sombre : seul le geste sur la corde allume le logo */
+    var lance = false;
+    function allume() {
+      if (lance) return; lance = true;
+      try { sessionStorage.setItem('entre', '1'); } catch (e) {}
+      intro.classList.remove('noir'); intro.classList.add('allume');
+      video.addEventListener('timeupdate', function () { if (video.currentTime > 3.6) entre(); });
+      video.addEventListener('ended', entre);
+      video.addEventListener('error', entre);
+      video.muted = false;
+      var p = video.play();
+      if (p) p.catch(function () { video.muted = true; video.play().catch(entre); });
+      setTimeout(entre, 7000);
+    }
+    new window.MyllCorde(document.getElementById('c-porte'), { lache: function (force) { if (force > 30) allume(); } });
+    document.getElementById('porte-b').addEventListener('click', allume);
   }
-  document.getElementById('intro-passer').addEventListener('click', entre);
+  document.getElementById('intro-passer').addEventListener('click', function () { try { sessionStorage.setItem('entre', '1'); } catch (e) {} video.pause(); entre(); });
 
   var dialogue = document.getElementById('pres'), pres = document.getElementById('pres-v');
   document.getElementById('pres-b').addEventListener('click', function () { dialogue.showModal(); pres.play().catch(function () {}); });

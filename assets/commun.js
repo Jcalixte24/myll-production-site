@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var Son = window.MyllSon;
-  var PAGES = [['index.html', 'Accueil'], ['qui-sommes-nous.html', 'Qui sommes-nous ?'], ['services.html', 'Nos services'], ['projets.html', 'Nos projets'],
+  var PAGES = [['index.html', 'Accueil'], ['qui-sommes-nous.html', 'Qui sommes-nous ?'], ['services.html', 'Nos services'], ['projets.html', 'Nos projets'], ['ambe-kele.html', 'Ambé Kélé'],
     ['banque-de-sons.html', 'Banque de sons'], ['ils-nous-ont-fait-confiance.html', 'Ils nous ont fait confiance'], ['contact.html', 'Contact']];
   var ici = location.pathname.split('/').pop() || 'index.html';
   var tete = document.querySelector('.tete');

@@ -54,7 +54,7 @@ h2{font-size:clamp(2rem,5.6vw,4.6rem);font-weight:800;line-height:1.04;letter-sp
 .choix button[aria-pressed="true"]{background:var(--or);border-color:var(--or);color:var(--noir)}
 .image .legende{color:#f2e9e2;text-shadow:0 1px 8px #000}
 /* identité */
-#dessin{width:min(1200px,100%);height:52vh;min-height:300px;touch-action:none;cursor:crosshair;background:repeating-linear-gradient(90deg,transparent 0 calc(12.5% - 1px),#e9e5e9 calc(12.5% - 1px) 12.5%);border-radius:18px}
+#dessin{width:min(1200px,100%);height:52vh;min-height:300px;touch-action:none;cursor:crosshair;background:repeating-linear-gradient(90deg,transparent 0 calc(12.5% - 1px),#2a2119 calc(12.5% - 1px) 12.5%);border-radius:18px}
 /* publicité */
 .publicite{gap:1rem}
 .publicite .corde{height:120px;margin-bottom:-90px;position:relative;z-index:1;pointer-events:none}

@@ -4,7 +4,7 @@ from pathlib import Path
 
 RACINE = Path(__file__).resolve().parent.parent
 NAV = [("index.html", "Accueil"), ("qui-sommes-nous.html", "Qui sommes-nous ?"), ("services.html", "Nos services"),
-       ("projets.html", "Nos projets"), ("banque-de-sons.html", "Banque de sons"),
+       ("projets.html", "Nos projets"), ("ambe-kele.html", "Ambé Kélé"), ("banque-de-sons.html", "Banque de sons"),
        ("ils-nous-ont-fait-confiance.html", "Ils nous ont fait confiance"), ("contact.html", "Contact")]
 WA = "https://wa.me/2250102529724"
 PARTENAIRES = [("ministere-culture-francophonie", "Ministère de la Culture et de la Francophonie"), ("yelams-couleur", "YELAM’S Créative"),
@@ -41,20 +41,21 @@ def page(fichier, titre, ligne, chapo, corps, scripts=""):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{titre} — MYLL Production</title>
 <meta name="description" content="{chapo}">
-<meta name="theme-color" content="#fcfbfc">
+<meta name="theme-color" content="#0b0907">
 <link rel="icon" href="logos/myll-production.png">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/corde.css">
 <link rel="stylesheet" href="assets/relief.css">
 <link rel="stylesheet" href="assets/pages.css">
+<link rel="stylesheet" href="assets/nuit.css">
 <script type="importmap">{{"imports":{{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}}}</script>
 </head>
 <body class="interieure">
 <a class="skip" href="#contenu">Aller au contenu</a>
-<header class="tete"><a class="marque" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production.png" alt="MYLL Production" width="70" height="50"></a></header>
+<header class="tete"><a class="marque" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production-blanc.png" alt="MYLL Production" width="70" height="50"></a></header>
 <main>
 <section class="s une" id="une">
-  <div class="scene3d petit" id="scene3d"><img src="logos/myll-production.png" alt="MYLL Production"></div>
+  <div class="scene3d petit" id="scene3d"><img src="logos/myll-production-blanc.png" alt="MYLL Production"></div>
   <h1 class="titre-p" id="titre-p">{ligne}</h1>
   <canvas class="corde" id="c-une" aria-hidden="true"></canvas>
   <p class="chapo" id="contenu">{chapo}</p>
@@ -62,7 +63,7 @@ def page(fichier, titre, ligne, chapo, corps, scripts=""):
 {corps}
 <footer class="fin">
   <a class="suivant" href="{suivant[0]}"><small>Scène suivante</small>{suivant[1]} →</a>
-  <div class="scene3d fin3d" id="scene3d-fin"><img src="logos/myll-production.png" alt="MYLL Production" loading="lazy"></div>
+  <div class="scene3d fin3d" id="scene3d-fin"><img src="logos/myll-production-blanc.png" alt="MYLL Production" loading="lazy"></div>
   <p class="slogan">Music to stand out</p>
   <nav aria-label="Pages du site">{liens}</nav>
   <small>© 2021–2026 MYLL Production · Abidjan</small>
@@ -146,7 +147,33 @@ page("projets.html", "Nos projets", "Nos projets", "Au-delà des commandes, MYLL
 <figure>{img("img/affiche-point-de-non-retour.jpg", "Point de non retour")}<figcaption><b>Point de non retour</b>Joué en direct par les musiciens</figcaption></figure></div>''')
      + bloc("soiree", f'<h2>La soirée en images.</h2><div class="ronde" id="ronde">{photos}</div><p class="centre">Glissez pour faire tourner.</p><details class="equipe"><summary class="b">Voir les 13 musiciens de l’édition 1</summary><ul>{musiciens}</ul></details>')
      + bloc("masterclass", f'''<div class="duo">{img("img/affiche-esca.jpg", "Affiche de la masterclass à l’ESCA Ciné", "cliche")}<div><p class="etiquette">Masterclass · 2 décembre 2026</p><h2>Musique de film &amp; sound design.</h2><p>« L’art de raconter en images : composition, orchestration et sound design. » Une masterclass animée par Illman Touré à l’ESCA Ciné (École Spécialisée de Cinéma et Audiovisuel), à Abidjan, pour échanger avec de futurs professionnels du cinéma.</p></div></div>''')
-     + bloc("ambe", f'''<h2 class="geant brun">Ambé Kélé</h2><p class="centre texte">Nous sommes un.</p>{img("img/ambe-kele.jpg", "Visuel d’ambiance Ambé Kélé", "large-img")}<p class="centre"><a class="b plein" href="index.html#ambe">Entrer dans la maison</a></p>'''))
+     + bloc("ambe", f'''<h2 class="geant brun">Ambé Kélé</h2><p class="centre texte">« Nous sommes un », en dioula. Notre prochain rendez-vous : avril 2027.</p>{img("img/ambe-kele.jpg", "Visuel d’ambiance Ambé Kélé", "large-img")}<p class="centre"><a class="b plein" href="ambe-kele.html">Découvrir la résidence</a></p>'''))
+
+# ---------- Ambé Kélé ----------
+def paves(liste):
+    return "".join(f'<article class="pave {c}"><h3>{t}</h3><p>{p}</p></article>' for c, t, p in liste)
+
+
+page("ambe-kele.html", "Ambé Kélé", "Ambé Kélé", "« Nous sommes un », en dioula : une résidence d’immersion de 12 jours à Abidjan pour la musique à l’image, en avril 2027.",
+     bloc("pourquoi", '<h2>Pourquoi cette résidence.</h2><p class="centre texte">En Côte d’Ivoire, le compositeur de musique à l’image est souvent associé au film une fois les décisions créatives et budgétaires prises. Il n’existe pas aujourd’hui de formation spécialisée, alignée sur les standards internationaux et adaptée au marché local.</p><div class="quatre">'
+          + paves([("o", "Formation spécialisée", "Synchronisation, composition sur image, enregistrement pour le film, méthodes professionnelles."),
+                   ("n", "Dialogue", "Entre compositeurs, réalisateurs et producteurs, dès le développement des projets."),
+                   ("w", "Culture économique et juridique", "Droits d’auteur, contrats de commande, édition, financement."),
+                   ("o", "Réseau et débouchés", "Festivals, marchés, producteurs.")]) + '</div>')
+     + bloc("temps", '<h2>Un projet en trois temps.</h2><div class="trois">'
+            + paves([("w", "1. BOMLAAH", "<strong>Révéler et fédérer.</strong> Masterclass et ciné-concert, le 13 novembre 2026."),
+                     ("o", "2. Ambé Kélé", "<strong>Professionnaliser et relier.</strong> Résidence de 12 jours, avril 2027."),
+                     ("n", "3. Incubateur", "<strong>Insérer et entreprendre.</strong> Trois mois, de mai à juillet 2027.")]) + '</div>')
+     + bande(["Ambé Kélé", "Nous sommes un", "Avril 2027", "Abidjan"])
+     + bloc("residence", f'''<h2>La résidence.</h2>{img("img/ambe-kele.jpg", "Visuel d’ambiance Ambé Kélé", "large-img")}
+<div class="chiffres grands"><p><b data-n="12">12</b>jours</p><p><b data-n="6">6</b>binômes compositeur / réalisateur</p><p><b data-n="4">4</b>mentors</p><p><b data-n="12">12</b>thématiques</p></div>
+<ul class="noms"><li>Métier de la musique à l’image</li><li>Dialogue réalisateur-compositeur</li><li>Synchronisation</li><li>Enregistrement pour le film</li><li>Production</li><li>Droits et économie</li><li>Pitching</li><li>Distribution et festivals</li></ul>
+<div class="trois">{paves([("n", "Le matin", "Masterclass."), ("o", "L’après-midi", "Création accompagnée : chaque binôme mène une œuvre de l’idée à la restitution."), ("w", "Le soir", "Rencontres.")])}</div>
+<p class="centre texte">À l’arrivée : six œuvres originales présentées devant un jury de professionnels, six pitchs et le lancement du Réseau Ambé Kélé.</p>''')
+     + bloc("objectifs", '''<h2>Nos objectifs.</h2><p class="centre texte">Contribuer à structurer la filière de la musique à l’image en Côte d’Ivoire et à insérer professionnellement ses jeunes talents.</p>
+<ul class="points"><li>Former les compositeurs ivoiriens aux standards internationaux de la musique à l’image.</li><li>Favoriser l’insertion par des missions réelles, des mises en relation avec des réalisateurs et l’appui à la formalisation de l’activité.</li><li>Fonder le Réseau Ambé Kélé, communauté durable de compositeurs, réalisateurs et producteurs.</li><li>Valoriser le processus de création et les œuvres issues de la résidence.</li></ul>''')
+     + bloc("candidatures", f'''<p class="etiquette centre">Appel à candidatures</p><h2 class="geant">Janvier – février 2027</h2><p class="centre texte">Douze artistes seront sélectionnés par un comité artistique, qui recherchera la parité et la diversité des parcours.</p>
+<p class="centre"><a class="b plein" href="{WA}?text=Bonjour%20MYLL%20Production%2C%20je%20souhaite%20%C3%AAtre%20pr%C3%A9venu%20de%20l%E2%80%99appel%20%C3%A0%20candidatures%20Amb%C3%A9%20K%C3%A9l%C3%A9." target="_blank" rel="noopener">Me prévenir à l’ouverture</a></p>'''))
 
 # ---------- Banque de sons ----------
 SONS = [("Jingle radio", "jingle", "o"), ("Logo sonore", "logo", "n"), ("Percussions", "percu", "w"), ("Kora", "kora", "o"),

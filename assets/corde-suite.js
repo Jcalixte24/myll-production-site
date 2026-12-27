@@ -73,7 +73,7 @@
     var t = (ms || 0) / 1000;
     PISTES.forEach(function (p) {
       var c = p.c, x = c.getContext('2d'), W = c.width = c.clientWidth, H = c.height = c.clientHeight, fin = 15 + (W - 30) * p.r.value / 100;
-      x.strokeStyle = '#0a080a'; x.lineWidth = 2; x.beginPath(); x.moveTo(fin, H / 2); x.lineTo(W, H / 2); x.stroke();
+      x.strokeStyle = '#6b5236'; x.lineWidth = 2; x.beginPath(); x.moveTo(fin, H / 2); x.lineTo(W, H / 2); x.stroke();
       x.strokeStyle = '#ffa300'; x.lineWidth = 6; x.lineCap = 'round'; x.beginPath();
       for (var px = 4; px <= fin; px += 5) { var y = H / 2 + Math.sin(px * 0.09 + t * 16) * Math.sin(Math.PI * px / fin) * p.energie * 12; if (px === 4) x.moveTo(px, y); else x.lineTo(px, y); }
       x.stroke(); p.energie *= 0.93;
