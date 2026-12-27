@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MYLL Production — Production phonographique à Abidjan</title>
+<meta name="description" content="MYLL Production, société ivoirienne de production phonographique fondée en 2021 : musiques de films, identités sonores, accompagnement d’artistes.">
+<meta name="theme-color" content="#0b0907">
+<meta property="og:title" content="MYLL Production — Production phonographique à Abidjan">
+<meta property="og:description" content="MYLL Production, société ivoirienne de production phonographique fondée en 2021 : musiques de films, identités sonores, accompagnement d’artistes.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="logos/myll-production.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="playhead" aria-hidden="true"></div><div id="glow" aria-hidden="true"></div>
+<a class="skip" href="#main">Aller au contenu</a>
+<header id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production-blanc.png" alt="MYLL Production" width="64" height="46"></a>
+    <div class="nav-r"><button class="son-btn" id="son" type="button" aria-pressed="false" aria-label="Activer l’ambiance sonore"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="t">Ambiance</span></button></div>
+    <nav aria-label="Navigation principale">
+      <ul id="links"><li><a href="index.html" aria-current="page">Accueil</a></li><li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li><li><a class="cta" href="contact.html">Contact</a></li></ul>
+    </nav>
+    <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <canvas class="wave" id="wave" aria-hidden="true"></canvas>
+  <div class="fond" aria-hidden="true"><img src="img/bomlaah-scene.jpg" alt="" width="1500" height="1000" fetchpriority="high"></div>
+  <div class="wrap hero-g">
+    <div>
+      <div class="cue rv">Production phonographique · Abidjan</div>
+      <h1 class="rv d1 titre-g"><span>Le son qui</span><span><em>porte</em> votre</span><span>image.</span></h1>
+      <p class="lead rv d2">MYLL Production conçoit et produit l’univers sonore des entreprises, des films et des artistes : identités sonores, bandes originales, production musicale.</p>
+      <div class="btns rv d3"><a class="btn plein" href="services.html">Nos services</a><a class="btn" href="projets.html">Voir nos projets</a></div>
+    </div>
+    <div class="vinyl rv d2" id="vinyl" aria-hidden="true"><div class="lab"><img src="logos/myll-production.png" alt="" width="120" height="86"></div></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div>
+  <span>Bandes originales</span><span>Identités sonores</span><span>Jingles</span><span>Mixage</span><span>Production musicale</span><span>Sound design</span>
+  <span>Bandes originales</span><span>Identités sonores</span><span>Jingles</span><span>Mixage</span><span>Production musicale</span><span>Sound design</span>
+</div></div>
+
+<section class="sec"><div class="wrap">
+  <div class="cue rv">Ce que nous faisons</div>
+  <h2 class="rv d1">Trois métiers, <em>une signature.</em></h2>
+  <div class="imgcards">
+    <a class="icard rv" href="services.html#cinema"><img src="img/ed1-projection.jpg" alt="Projection d’un court métrage lors du ciné-concert BOMLAAH" width="1500" height="1000" loading="lazy"><div><span class="num">01</span><h3>Cinéma</h3><p>Bandes originales, mixage final, sound design.</p><span class="go">Découvrir →</span></div></a>
+    <a class="icard rv d1" href="services.html#entreprises"><img src="img/illus-projecteur.jpg" alt="Illustration : un projecteur et des ondes sonores" width="1024" height="576" loading="lazy"><div><span class="num">02</span><h3>Entreprises</h3><p>Identités sonores, jingles, musiques de marque.</p><span class="go">Découvrir →</span></div></a>
+    <a class="icard rv d2" href="services.html#artistes"><img src="img/ed1-percussions.jpg" alt="Musiciens sur la scène de BOMLAAH" width="1500" height="1000" loading="lazy"><div><span class="num">03</span><h3>Artistes</h3><p>Production, arrangement, accompagnement.</p><span class="go">Découvrir →</span></div></a>
+  </div>
+</div></section>
+
+<section class="piano-sec" id="piano"><div class="wrap">
+  <div class="piano-top">
+    <div>
+      <div class="cue rv">Studio · à vous de jouer</div>
+      <h2 class="rv d1">Le piano, <em>au bout des doigts.</em></h2>
+      <p class="lead rv d2">Touchez les touches, ou jouez au clavier de votre ordinateur. Chaque note est générée dans votre navigateur.</p>
+    </div>
+    <div class="piano-btns rv d2">
+      <button class="btn plein" id="piano-demo" type="button" aria-pressed="false">▶ Écouter un morceau</button>
+    </div>
+  </div>
+  <div class="piano-scene rv d1" id="piano-scene">
+    <canvas id="notes" aria-hidden="true"></canvas>
+    <div class="keys" id="keys" role="group" aria-label="Clavier de piano, deux octaves"></div>
+  </div>
+  <div class="mixer" id="mixer" role="group" aria-label="Table de mixage du morceau">
+    <label><span>Piano</span><input type="range" min="0" max="100" value="100" data-bus="piano" aria-label="Volume du piano"></label>
+    <label><span>Basse</span><input type="range" min="0" max="100" value="70" data-bus="bass" aria-label="Volume de la basse"></label>
+    <label><span>Nappe</span><input type="range" min="0" max="100" value="55" data-bus="pad" aria-label="Volume de la nappe"></label>
+  </div>
+  <p class="piano-hint" style="margin-top:1.4rem">Clavier : A W S E D F T G Y H U J K O L P M · Le son ne démarre qu’après votre premier geste.</p>
+</div></section>
+<section class="sec"><div class="wrap">
+  <div class="stats rv">
+    <div><b>2021</b><span>fondation de MYLL Production</span></div>
+    <div><b>30+</b><span>productions à l’actif d’Illman Touré</span></div>
+    <div><b>13</b><span>musiciens en live à BOMLAAH</span></div>
+    <div><b>180</b><span>spectateurs au ciné-concert</span></div>
+  </div>
+</div></section>
+
+<section class="sec alt"><div class="wrap split">
+  <figure class="portrait rv">
+    <img src="img/illman-toure.jpg" alt="Illman Touré dans son studio, un tambour sous le bras" width="1000" height="793" loading="lazy">
+    <figcaption><b>Illman Touré</b><span>Fondateur · compositeur · alias Sir Heal</span></figcaption>
+  </figure>
+  <div>
+    <div class="cue rv">Derrière MYLL</div>
+    <h2 class="rv d1">Un compositeur, <em>un studio.</em></h2>
+    <p class="lead rv d2">Compositeur et sound designer basé à Abidjan, Illman Touré fusionne héritage africain et technologies immersives. Pour lui, le son est un acteur narratif.</p>
+    <div class="chips rv d2"><span><b>2026</b> Festival Music &amp; Cinéma de Marseille</span><span><b>2025</b> Résidence à Dakar</span><span><b>2024</b> Certification BOOST by SIMA</span></div>
+    <div class="btns rv d3"><a class="btn plein" href="qui-sommes-nous.html">Qui sommes-nous ?</a><a class="btn" href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal ↗</a></div>
+  </div>
+</div></section>
+
+<section class="band"><img src="img/ed1-salle.jpg" alt="" width="1500" height="1000" loading="lazy"><div class="wrap"><div class="cue rv">À la une</div><h2 class="rv d1">BOMLAAH, première édition : <em>180 spectateurs, 13 musiciens.</em></h2><div class="btns rv d2"><a class="btn plein" href="projets.html#bomlaah">Découvrir le projet</a></div></div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="cue rv">Sélection de réalisations</div>
+  <h2 class="rv d1">Du court métrage <em>à la marque.</em></h2>
+  <div class="refs">
+    <article class="ref rv"><span class="y">Abidjan · 2026</span><h3>Eeeh Papa</h3><p>Long métrage de Christ Vital. Compositeur de la bande originale et mixage final.</p></article>
+    <article class="ref rv d1"><span class="y">Abidjan · 2026</span><h3>Corlay, 60 ans</h3><p>Film institutionnel. Composition de la bande originale.</p></article>
+    <article class="ref rv d2"><span class="y">Abidjan · 2026</span><h3>SNKA, Salon National du Karité</h3><p>Branding sonore.</p></article>
+  </div>
+  <div class="btns"><a class="btn" href="services.html">Toutes nos références</a></div>
+</div></section>
+<section class="sec"><div class="wrap"><div class="bande rv">
+  <h2>Un projet en tête ?<br>Parlons-en.</h2>
+  <a class="btn" href="contact.html">Nous contacter</a>
+</div></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-g">
+      <div>
+        <img src="logos/myll-production-blanc.png" alt="MYLL Production" width="78" height="56" loading="lazy">
+        <p>Production phonographique ivoirienne. Identités sonores, musiques de films et accompagnement d’artistes.</p>
+      </div>
+      <ul aria-label="Sites partenaires">
+        <li><a href="https://bomlaah.com" target="_blank" rel="noopener">bomlaah.com ↗</a></li>
+        <li><a href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal, site d’Illman Touré ↗</a></li>
+      </ul>
+      <ul aria-label="Pages">
+        <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="copy"><span>© 2021–2026 MYLL Production · Abidjan, Côte d’Ivoire</span><span>Tous droits réservés</span></div>
+  </div>
+</footer>
+<script src="assets/sons.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/music.js"></script>
+<script src="assets/piano.js"></script>
+
+</body>
+</html>

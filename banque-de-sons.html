@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Banque de sons — MYLL Production</title>
+<meta name="description" content="La banque de sons de MYLL Production : jingles, ambiances et sons disponibles.">
+<meta name="theme-color" content="#0b0907">
+<meta property="og:title" content="Banque de sons — MYLL Production">
+<meta property="og:description" content="La banque de sons de MYLL Production : jingles, ambiances et sons disponibles.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="logos/myll-production.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div id="playhead" aria-hidden="true"></div><div id="glow" aria-hidden="true"></div>
+<a class="skip" href="#main">Aller au contenu</a>
+<header id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production-blanc.png" alt="MYLL Production" width="64" height="46"></a>
+    <div class="nav-r"><button class="son-btn" id="son" type="button" aria-pressed="false" aria-label="Activer l’ambiance sonore"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="t">Ambiance</span></button></div>
+    <nav aria-label="Navigation principale">
+      <ul id="links"><li><a href="index.html">Accueil</a></li><li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html" aria-current="page">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li><li><a class="cta" href="contact.html">Contact</a></li></ul>
+    </nav>
+    <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+<section class="phead img"><img src="img/illus-cordes.jpg" alt="" width="1500" height="1000" fetchpriority="high"><canvas class="wave" aria-hidden="true"></canvas><div class="wrap"><div class="cue rv">Banque de sons</div><h1 class="rv d1">Les sons <em>disponibles.</em></h1><p class="lead rv d2">Écoutez les sons proposés par MYLL Production et contactez-nous pour les obtenir.</p></div></section>
+
+<section class="sec" style="padding-top:1rem"><div class="wrap">
+  <div id="filtres" class="filtres" role="group" aria-label="Filtrer par catégorie" hidden></div>
+  <div id="sons" class="sons" aria-live="polite"></div>
+  <div id="sons-vide" class="vide-etat rv">
+    <div class="onde" aria-hidden="true"><i style="--h:10px"></i><i style="--h:22px"></i><i style="--h:34px"></i><i style="--h:18px"></i><i style="--h:40px"></i><i style="--h:26px"></i><i style="--h:14px"></i><i style="--h:36px"></i><i style="--h:20px"></i><i style="--h:30px"></i><i style="--h:12px"></i><i style="--h:24px"></i><i style="--h:38px"></i><i style="--h:16px"></i><i style="--h:28px"></i></div>
+    <h3>La banque de sons arrive bientôt</h3>
+    <p>Nous préparons la sélection des sons disponibles. En attendant, dites-nous ce que vous cherchez.</p>
+    <div class="btns" style="justify-content:center"><a class="btn plein" href="contact.html">Demander un son</a></div>
+  </div>
+</div></section>
+<section class="piano-sec" id="piano"><div class="wrap">
+  <div class="piano-top">
+    <div>
+      <div class="cue rv">Studio · à vous de jouer</div>
+      <h2 class="rv d1">Le piano, <em>au bout des doigts.</em></h2>
+      <p class="lead rv d2">Touchez les touches, ou jouez au clavier de votre ordinateur. Chaque note est générée dans votre navigateur.</p>
+    </div>
+    <div class="piano-btns rv d2">
+      <button class="btn plein" id="piano-demo" type="button" aria-pressed="false">▶ Écouter un morceau</button>
+    </div>
+  </div>
+  <div class="piano-scene rv d1" id="piano-scene">
+    <canvas id="notes" aria-hidden="true"></canvas>
+    <div class="keys" id="keys" role="group" aria-label="Clavier de piano, deux octaves"></div>
+  </div>
+  <div class="mixer" id="mixer" role="group" aria-label="Table de mixage du morceau">
+    <label><span>Piano</span><input type="range" min="0" max="100" value="100" data-bus="piano" aria-label="Volume du piano"></label>
+    <label><span>Basse</span><input type="range" min="0" max="100" value="70" data-bus="bass" aria-label="Volume de la basse"></label>
+    <label><span>Nappe</span><input type="range" min="0" max="100" value="55" data-bus="pad" aria-label="Volume de la nappe"></label>
+  </div>
+  <p class="piano-hint" style="margin-top:1.4rem">Clavier : A W S E D F T G Y H U J K O L P M · Le son ne démarre qu’après votre premier geste.</p>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-g">
+      <div>
+        <img src="logos/myll-production-blanc.png" alt="MYLL Production" width="78" height="56" loading="lazy">
+        <p>Production phonographique ivoirienne. Identités sonores, musiques de films et accompagnement d’artistes.</p>
+      </div>
+      <ul aria-label="Sites partenaires">
+        <li><a href="https://bomlaah.com" target="_blank" rel="noopener">bomlaah.com ↗</a></li>
+        <li><a href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal, site d’Illman Touré ↗</a></li>
+      </ul>
+      <ul aria-label="Pages">
+        <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="copy"><span>© 2021–2026 MYLL Production · Abidjan, Côte d’Ivoire</span><span>Tous droits réservés</span></div>
+  </div>
+</footer>
+<script src="assets/sons.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/music.js"></script>
+<script src="assets/piano.js"></script>
+
+</body>
+</html>
