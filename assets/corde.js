@@ -104,7 +104,9 @@ window.MyllCorde = (function () {
       if (centres.length !== lettres.length) mesure();
       lettres.forEach(function (s, i) {
         var y = c.dep(centres[i]), pente = c.dep(centres[i] + 20) - c.dep(centres[i] - 20);
-        s.style.transform = 'translateY(' + (y * (i < 8 ? 0.55 : 0.9)).toFixed(1) + 'px) rotate(' + (pente * 0.5).toFixed(2) + 'deg)';
+        /* vers le haut, le saut reste court : le titre ne doit pas entrer dans le logo */
+        var saut = Math.max(-8, y * (innerWidth <= 760 ? 0.45 : (i < 8 ? 0.55 : 0.9)));
+        s.style.transform = 'translateY(' + saut.toFixed(1) + 'px) rotate(' + (pente * 0.5).toFixed(2) + 'deg)';
       });
     }
   });
