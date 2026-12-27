@@ -4,118 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nos services — MYLL Production</title>
-<meta name="description" content="Musique et son pour le cinéma, les entreprises et les artistes : bandes originales, identités sonores, production musicale.">
-<meta name="theme-color" content="#0b0907">
-<meta property="og:title" content="Nos services — MYLL Production">
-<meta property="og:description" content="Musique et son pour le cinéma, les entreprises et les artistes : bandes originales, identités sonores, production musicale.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
+<meta name="description" content="Toute la chaîne audio, un même soin : prise de son, montage, mixage, livraison, pour le cinéma, les entreprises et les artistes.">
+<meta name="theme-color" content="#fcfbfc">
 <link rel="icon" href="logos/myll-production.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/corde.css">
+<link rel="stylesheet" href="assets/relief.css">
+<link rel="stylesheet" href="assets/pages.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head>
-<body>
-<div id="glow" aria-hidden="true"></div>
-<a class="skip" href="#main">Aller au contenu</a>
-<header id="nav">
-  <div class="wrap nav-in">
-    <a class="logo" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production-blanc.png" alt="MYLL Production" width="64" height="46"></a>
-    <div class="nav-r"><button class="son-btn" id="son" type="button" aria-pressed="false" aria-label="Activer l’ambiance sonore"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="t">Ambiance</span></button></div>
-    <nav aria-label="Navigation principale">
-      <ul id="links"><li><a href="index.html">Accueil</a></li><li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html" aria-current="page">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li><li><a class="cta" href="contact.html">Contact</a></li></ul>
-    </nav>
-    <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
-  </div>
-</header>
-<main id="main">
-<section class="scene"><img class="bg" src="img/ed1-expert.jpg" alt="" width="1500" height="1000" fetchpriority="high"><div class="mot" aria-hidden="true"><span style="--k:0">S</span><span style="--k:1">e</span><span style="--k:2">r</span><span style="--k:3">v</span><span style="--k:4">i</span><span style="--k:5">c</span><span style="--k:6">e</span><span style="--k:7">s</span></div><img class="fg" src="img/fg-ed1-expert.webp" alt="" width="1500" height="1000"><div class="voile"></div>
-<div class="wrap">
-  <div class="cue rv">Nos services</div>
-  <h1 class="rv d1">Trois métiers, <em>un même soin.</em></h1>
-  <p class="lead rv d2">Que vous réalisiez un film, construisiez une marque ou prépariez un projet musical, nous créons le son qui vous correspond.</p>
-</div>
-<div class="touches" aria-hidden="true"></div>
+<body class="interieure">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="tete"><a class="marque" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production.png" alt="MYLL Production" width="70" height="50"></a></header>
+<main>
+<section class="s une" id="une">
+  <div class="scene3d petit" id="scene3d"><img src="logos/myll-production.png" alt="MYLL Production"></div>
+  <h1 class="titre-p" id="titre-p">Nos services</h1>
+  <canvas class="corde" id="c-une" aria-hidden="true"></canvas>
+  <p class="chapo" id="contenu">Toute la chaîne audio, un même soin : prise de son, montage, mixage, livraison, pour le cinéma, les entreprises et les artistes.</p>
 </section>
+<section class="s bloc " id="chaine"><div class="large"><h2>Toute la chaîne audio.</h2><ol class="chaine"><li>Prise de son</li><li>Montage</li><li>Mixage</li><li>Livraison</li></ol><p class="centre"><a class="b plein" href="#cinema">Cinéma</a> <a class="b" href="#entreprises">Entreprises</a> <a class="b" href="#artistes">Artistes</a></p></div></section>
+<section class="s bloc metier" id="cinema"><div class="large"><div class="duo"><div><h2>Cinéma</h2><p class="accroche">Le son et la musique de vos œuvres, du court au long métrage.</p><ul class="points"><li>Musique de film et bande originale</li><li>Prise de son</li><li>Montage son, sound design et mixage</li></ul></div>
+<img class="cliche" src="img/bomlaah-orchestre.jpg" alt="Ciné-concert BOMLAAH, musiciens en direct" loading="lazy"></div><p class="vu-titre">Vu dans</p><div class="affichettes films"><span>Eeeh Papa<em>2026</em></span><span>On the Surface<em>2025</em></span><span>Allah n’est pas obligé<em>2024 · ingénierie du son</em></span><span>Soirée de Wow<em>2022</em></span></div></div></section>
+<section class="s bloc metier" id="entreprises"><div class="large"><div class="duo"><div><h2>Entreprises</h2><p class="accroche">Un univers sonore qui rend votre marque reconnaissable.</p><ul class="points"><li>Identité sonore et branding sonore</li><li>Films institutionnels</li><li>Jingles, habillage et musique d’événement</li></ul></div>
+<img class="cliche" src="img/illus-cordes.jpg" alt="Illustration : cordes en mouvement" loading="lazy"></div><p class="vu-titre">Vu pour</p><div class="affichettes marques"><span>SNKA<em>2026</em></span><span>Corlay<em>60 ans</em></span><span>Vinci Group</span><span>GNA Assurances</span><span>THOG Agency</span><span>BBL Energy Drink</span></div></div></section>
+<section class="s bloc metier" id="artistes"><div class="large"><div class="duo"><div><h2>Artistes</h2><p class="accroche">Un accompagnement de la création à la production.</p><ul class="points"><li>Production et arrangement</li><li>Prise de son et mixage</li><li>Direction artistique et structuration de projets</li></ul></div>
+<img class="cliche" src="img/ed1-percussions.jpg" alt="Percussions en répétition" loading="lazy"></div><p class="vu-titre">Collaborations</p><div class="affichettes artistes"><span>GapC</span><span>Etser Emmanuel</span><span>Bloom Trappers</span><span>Morijah</span></div></div></section>
+<div class="bande" aria-hidden="true"><div><span>Cinéma</span><i></i><span>Entreprises</span><i></i><span>Artistes</span><i></i><span>Culture & formation</span><i></i><span>Cinéma</span><i></i><span>Entreprises</span><i></i><span>Artistes</span><i></i><span>Culture & formation</span><i></i></div></div><section class="s bloc " id="culture"><div class="large"><div class="duo"><div><p class="etiquette">Nouveau volet · 2027</p><h2>La maison des projets culturels et de la formation.</h2><p>À partir de 2027, MYLL Production ouvre un volet consacré aux projets culturels et à la formation.</p><a class="b plein" href="contact.html">Nous en parler</a></div><img class="cliche" src="img/bomlaah-masterclass.jpg" alt="Masterclass BOMLAAH 2026" loading="lazy"></div></div></section>
+<section class="s bloc " id="methode"><div class="large"><h2>De l’idée au master final.</h2><div class="quatre"><article class="flip" tabindex="0"><div><div class="recto"><b>01</b><h3>Écoute</h3><span class="onde"></span></div><div class="verso"><p>Votre besoin, votre public, votre univers.</p></div></div></article><article class="flip" tabindex="0"><div><div class="recto"><b>02</b><h3>Proposition</h3><span class="onde"></span></div><div class="verso"><p>Une direction sonore et un devis clair.</p></div></div></article><article class="flip" tabindex="0"><div><div class="recto"><b>03</b><h3>Création</h3><span class="onde"></span></div><div class="verso"><p>Composition, prise de son, montage.</p></div></div></article><article class="flip" tabindex="0"><div><div class="recto"><b>04</b><h3>Livraison</h3><span class="onde"></span></div><div class="verso"><p>Mixage, master et fichiers prêts à diffuser.</p></div></div></article></div></div></section>
 
-<section class="sec" style="padding-top:1rem"><div class="wrap svc">
-
-  <div class="split" id="cinema"><span class="ghost" aria-hidden="true">CINÉMA</span>
-    <div><svg class="ico" viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="22" width="52" height="32" rx="4"/><path d="M6 22l8-12h10l-8 12M24 22l8-12h10l-8 12M42 22l8-12h8l-8 12"/><path d="M26 32l14 8-14 8z" fill="currentColor"/></svg><div class="cue rv">Canal 01</div><h2 class="rv d1">Cinéma</h2>
-      <p class="rv d1">Le son et la musique de vos œuvres, du court au long métrage.</p>
-      <ul class="l rv d2"><li>Composition de bande originale</li><li>Mixage final et sound design</li><li>Musique pour publicité et film institutionnel</li></ul>
-      <p class="seen rv d2"><b>Vu dans :</b> Eeeh Papa (2026) · On the Surface (2025) · Soirée de Wow (2022) · Allah n’est pas obligé (2024, ingénierie du son)</p>
-    </div>
-    <figure class="media  rv"><img src="img/ed1-projection.jpg" alt="Projection d’un court métrage accompagné en direct à BOMLAAH" width="1500" height="1000" loading="lazy"><figcaption>Ciné-concert BOMLAAH · 13 musiciens en direct</figcaption></figure>
-  </div>
-
-  <div class="split rev" id="entreprises"><span class="ghost" aria-hidden="true">MARQUES</span>
-    <div><svg class="ico" viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="10" width="48" height="44" rx="8"/><path d="M16 32h4M24 24v16M32 18v28M40 26v12M48 30v4"/></svg><div class="cue rv">Canal 02</div><h2 class="rv d1">Entreprises</h2>
-      <p class="rv d1">Un univers sonore qui rend votre marque reconnaissable.</p>
-      <ul class="l rv d2"><li>Identité sonore et branding sonore</li><li>Jingles et habillage</li><li>Musique d’événement et de communication</li></ul>
-      <p class="seen rv d2"><b>Vu pour :</b> SNKA 2026 · Corlay 60 ans · Vinci Group · GNA Assurances · THOG Agency · BBL Energy Drink</p>
-    </div>
-    <figure class="media  rv"><img src="img/illus-cordes.jpg" alt="Illustration : cordes de piano et ondes sonores" width="1500" height="1000" loading="lazy"><figcaption>Illustration · l’univers sonore d’une marque</figcaption></figure>
-  </div>
-
-  <div class="split" id="artistes"><span class="ghost" aria-hidden="true">ARTISTES</span>
-    <div><svg class="ico" viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="24" y="6" width="16" height="30" rx="8"/><path d="M14 30c0 10 8 18 18 18s18-8 18-18M32 48v10M22 58h20"/></svg><div class="cue rv">Canal 03</div><h2 class="rv d1">Artistes</h2>
-      <p class="rv d1">Un accompagnement de la création à la production.</p>
-      <ul class="l rv d2"><li>Production et arrangement</li><li>Direction artistique</li><li>Structuration de projets musicaux</li></ul>
-      <p class="seen rv d2"><b>Collaborations :</b> GapC · Etser Emmanuel · Bloom Trappers · Morijah</p>
-    </div>
-    <figure class="media  rv"><img src="img/ed1-percussions.jpg" alt="Musiciens lors de BOMLAAH, balafon et percussions" width="1500" height="1000" loading="lazy"><figcaption>Les musiciens de l’édition 1</figcaption></figure>
-  </div>
-</div></section>
-
-<section class="sec alt methode" id="methode"><div class="wrap">
-  <div class="cue rv">Notre méthode</div>
-  <h2 class="rv d1">De l’idée au <em>master final.</em></h2>
-  <div class="bande-son" aria-hidden="true"><span></span></div>
-  <ol class="chaine">
-    <li class="temps"><div class="ecran" aria-hidden="true"><div class="v v-ecoute"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><b></b></div></div><span class="rang" aria-hidden="true">01</span><h3>Écoute</h3><p>Votre besoin, votre public, votre univers.</p></li>
-    <li class="temps"><div class="ecran" aria-hidden="true"><svg class="v v-partition" viewBox="0 0 210 120"><path class="ligne" d="M6 34H204" pathLength="1" style="--i:0"/><path class="ligne" d="M6 48H204" pathLength="1" style="--i:1"/><path class="ligne" d="M6 62H204" pathLength="1" style="--i:2"/><path class="ligne" d="M6 76H204" pathLength="1" style="--i:3"/><path class="ligne" d="M6 90H204" pathLength="1" style="--i:4"/><g class="note" style="--i:0"><ellipse cx="34" cy="62" rx="8" ry="6" transform="rotate(-20 34 62)"/><path d="M41 60V28"/></g><g class="note" style="--i:1"><ellipse cx="68" cy="50" rx="8" ry="6" transform="rotate(-20 68 50)"/><path d="M75 48V16"/></g><g class="note" style="--i:2"><ellipse cx="104" cy="70" rx="8" ry="6" transform="rotate(-20 104 70)"/><path d="M111 68V36"/></g><g class="note" style="--i:3"><ellipse cx="140" cy="42" rx="8" ry="6" transform="rotate(-20 140 42)"/><path d="M147 40V8"/></g><g class="note" style="--i:4"><ellipse cx="176" cy="56" rx="8" ry="6" transform="rotate(-20 176 56)"/><path d="M183 54V22"/></g></svg></div><span class="rang" aria-hidden="true">02</span><h3>Proposition</h3><p>Une direction sonore et un devis clair.</p></li>
-    <li class="temps"><div class="ecran" aria-hidden="true"><div class="v v-eq"><i style="--i:0;--h:35%"></i><i style="--i:1;--h:93%"></i><i style="--i:2;--h:66%"></i><i style="--i:3;--h:76%"></i><i style="--i:4;--h:88%"></i><i style="--i:5;--h:48%"></i><i style="--i:6;--h:95%"></i><i style="--i:7;--h:54%"></i><i style="--i:8;--h:85%"></i><i style="--i:9;--h:81%"></i><i style="--i:10;--h:60%"></i><i style="--i:11;--h:94%"></i><i style="--i:12;--h:41%"></i></div></div><span class="rang" aria-hidden="true">03</span><h3>Création</h3><p>Composition, enregistrement, arrangements.</p></li>
-    <li class="temps"><div class="ecran" aria-hidden="true"><div class="v v-master"><div class="vinyle"><i></i></div><div class="couv"><span>MASTER</span><small>MYLL</small></div></div></div><span class="rang" aria-hidden="true">04</span><h3>Livraison</h3><p>Mixage, master et fichiers prêts à diffuser.</p></li>
-  </ol>
-</div></section>
-<a class="suite" href="projets.html">
-  <span class="suite-cadre"><img src="img/bomlaah-orchestre.jpg" alt="" width="1500" height="1000" loading="lazy"></span>
-  <span class="suite-mot" aria-hidden="true"><span style="--k:0">P</span><span style="--k:1">r</span><span style="--k:2">o</span><span style="--k:3">j</span><span style="--k:4">e</span><span style="--k:5">t</span><span style="--k:6">s</span></span>
-  <span class="suite-txt"><small>Piste suivante · 04 / 07</small><b>Nos projets <em>→</em></b></span>
-</a>
-</main>
-<ol class="rail" aria-label="Parcours du site"><li><a href="index.html"><span>Accueil</span><i></i></a></li><li><a href="qui-sommes-nous.html"><span>Qui sommes-nous ?</span><i></i></a></li><li><a href="services.html" aria-current="page"><span>Nos services</span><i></i></a></li><li><a href="projets.html"><span>Nos projets</span><i></i></a></li><li><a href="banque-de-sons.html"><span>Banque de sons</span><i></i></a></li><li><a href="ils-nous-ont-fait-confiance.html"><span>Ils nous font confiance</span><i></i></a></li><li><a href="contact.html"><span>Contact</span><i></i></a></li></ol>
-<footer>
-  <div class="wrap">
-    <div class="foot-g">
-      <div>
-        <img src="logos/myll-production-blanc.png" alt="MYLL Production" width="78" height="56" loading="lazy">
-        <p>Production phonographique ivoirienne. Identités sonores, musiques de films et accompagnement d’artistes.</p>
-      </div>
-      <ul aria-label="Sites partenaires">
-        <li><a href="https://bomlaah.com" target="_blank" rel="noopener">bomlaah.com ↗</a></li>
-        <li><a href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal, site d’Illman Touré ↗</a></li>
-      </ul>
-      <ul aria-label="Pages">
-        <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div class="copy"><span>© 2021–2026 MYLL Production · Abidjan, Côte d’Ivoire</span><span>Tous droits réservés</span></div>
-  </div>
+<footer class="fin">
+  <a class="suivant" href="projets.html"><small>Scène suivante</small>Nos projets →</a>
+  <div class="scene3d fin3d" id="scene3d-fin"><img src="logos/myll-production.png" alt="MYLL Production" loading="lazy"></div>
+  <p class="slogan">Music to stand out</p>
+  <nav aria-label="Pages du site"><a href="qui-sommes-nous.html">Qui sommes-nous ?</a><a href="services.html">Nos services</a><a href="projets.html">Nos projets</a><a href="banque-de-sons.html">Banque de sons</a><a href="ils-nous-ont-fait-confiance.html">Ils nous ont fait confiance</a><a href="contact.html">Contact</a></nav>
+  <small>© 2021–2026 MYLL Production · Abidjan</small>
 </footer>
-<script src="assets/sons.js"></script>
-<script src="assets/site.js"></script>
-<script src="assets/music.js"></script>
-<script src="assets/piano.js"></script>
-<script src="assets/stage.js"></script>
-<script src="assets/depth.js"></script>
-<script src="assets/scene.js"></script>
-<script src="assets/parcours.js"></script>
-<script src="assets/trajet.js"></script>
-<script src="assets/methode.js"></script>
-
+</main>
+<script>window.MYLL_ENTRE = true;</script>
+<script src="assets/corde-son.js"></script>
+<script src="assets/corde.js"></script>
+<script src="assets/commun.js"></script>
+<script src="assets/relief.js"></script>
+<script type="module" src="assets/logo3d.js"></script>
 </body>
 </html>

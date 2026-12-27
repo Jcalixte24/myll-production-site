@@ -4,167 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Qui sommes-nous ? — MYLL Production</title>
-<meta name="description" content="Entreprise ivoirienne de production phonographique fondée en 2021, MYLL Production conçoit l’univers sonore des marques, des films et des artistes.">
-<meta name="theme-color" content="#0b0907">
-<meta property="og:title" content="Qui sommes-nous ? — MYLL Production">
-<meta property="og:description" content="Entreprise ivoirienne de production phonographique fondée en 2021, MYLL Production conçoit l’univers sonore des marques, des films et des artistes.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
+<meta name="description" content="Fondée en 2021 à Abidjan, MYLL Production est une entreprise de production phonographique ivoirienne.">
+<meta name="theme-color" content="#fcfbfc">
 <link rel="icon" href="logos/myll-production.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/corde.css">
+<link rel="stylesheet" href="assets/relief.css">
+<link rel="stylesheet" href="assets/pages.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head>
-<body>
-<div id="glow" aria-hidden="true"></div>
-<a class="skip" href="#main">Aller au contenu</a>
-<header id="nav">
-  <div class="wrap nav-in">
-    <a class="logo" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production-blanc.png" alt="MYLL Production" width="64" height="46"></a>
-    <div class="nav-r"><button class="son-btn" id="son" type="button" aria-pressed="false" aria-label="Activer l’ambiance sonore"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="t">Ambiance</span></button></div>
-    <nav aria-label="Navigation principale">
-      <ul id="links"><li><a href="index.html">Accueil</a></li><li><a href="qui-sommes-nous.html" aria-current="page">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li><li><a class="cta" href="contact.html">Contact</a></li></ul>
-    </nav>
-    <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
-  </div>
-</header>
-<main id="main">
-<section class="scene"><img class="bg" src="img/ed1-salle.jpg" alt="" width="1500" height="1000" fetchpriority="high"><div class="mot" aria-hidden="true"><span style="--k:0">M</span><span style="--k:1">a</span><span style="--k:2">i</span><span style="--k:3">s</span><span style="--k:4">o</span><span style="--k:5">n</span></div><img class="fg" src="img/fg-ed1-salle.webp" alt="" width="1500" height="1000"><div class="voile"></div>
-<div class="wrap">
-  <div class="cue rv">Qui sommes-nous ?</div>
-  <h1 class="rv d1">Une maison de <em>production</em> sonore.</h1>
-  <p class="lead rv d2">Fondée en 2021 à Abidjan, MYLL Production est une entreprise de production phonographique ivoirienne.</p>
-</div>
-<div class="touches" aria-hidden="true"></div>
+<body class="interieure">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="tete"><a class="marque" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production.png" alt="MYLL Production" width="70" height="50"></a></header>
+<main>
+<section class="s une" id="une">
+  <div class="scene3d petit" id="scene3d"><img src="logos/myll-production.png" alt="MYLL Production"></div>
+  <h1 class="titre-p" id="titre-p">Qui sommes-nous ?</h1>
+  <canvas class="corde" id="c-une" aria-hidden="true"></canvas>
+  <p class="chapo" id="contenu">Fondée en 2021 à Abidjan, MYLL Production est une entreprise de production phonographique ivoirienne.</p>
 </section>
+<section class="s bloc " id="maison"><div class="large"><h2>Une maison de production sonore.</h2>
+<div class="trois"><article class="pave o"><h3>Ce que nous faisons</h3><p>MYLL Production conçoit et produit l’univers sonore des entreprises et des marques, des identités sonores aux bandes originales de films.</p></article>
+<article class="pave n"><h3>Notre vision</h3><p>Structurer et créer de la valeur dans les industries culturelles et créatives.</p></article>
+<article class="pave w"><h3>En 2026</h3><p>La maison a produit BOMLAAH, un événement qui réunit musique et image : masterclass le jour, ciné-concert le soir.</p></article></div></div></section>
+<div class="bande" aria-hidden="true"><div><span>Musique à l’image</span><i></i><span>Identité sonore</span><i></i><span>Prise de son</span><i></i><span>Mixage</span><i></i><span>Culture</span><i></i><span>Musique à l’image</span><i></i><span>Identité sonore</span><i></i><span>Prise de son</span><i></i><span>Mixage</span><i></i><span>Culture</span><i></i></div></div><section class="s bloc " id="fondateur"><div class="large"><div class="duo"><img class="portrait" src="img/illman-toure.jpg" alt="Illman Touré, fondateur de MYLL Production" loading="lazy">
+<div><h2>Illman Touré, alias Sir Heal.</h2><p>Compositeur et sound designer basé à Abidjan, il fusionne héritage africain et technologies immersives pour créer des architectures sonores où le son devient un acteur narratif. De l’identité de marque à la musique de film, il développe une signature hybride et moderne, toujours au service du récit.</p>
+<div class="chiffres"><p><b data-n="6">6</b>années d’expérience</p><p><b data-n="30">30</b>productions</p><p><b data-n="7">7</b>collaborations</p></div>
+<a class="b" href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Son site, Sir Heal ↗</a></div></div></div></section>
+<section class="s bloc " id="parcours"><div class="large"><h2>Une trajectoire qui s’accélère.</h2><ol class="chemin"><li class="jalon"><article><small>2021 · Abidjan</small><h3>Naissance de MYLL Production</h3><p>Une maison de production phonographique ivoirienne.</p></article></li><li class="jalon"><article><small>Déc. 2024 · Abidjan</small><h3>Certification BOOST by SIMA × CNM Paris</h3><p>Parcours 360 des métiers des industries de la musique.</p></article></li><li class="jalon"><article><small>Nov. 2025 · Dakar</small><h3>Résidence artistique</h3><p>KIM’ART SOUND × AFRIC’ART PROGRESS, avec l’Institut français de Paris.</p></article></li><li class="jalon"><article><small>Mars 2026 · Abidjan</small><h3>Avant-première d’Allah n’est pas obligé</h3><p>Long métrage de Zaven Najjar, distribué par Pathé dans 8 pays africains.</p></article></li><li class="jalon"><article><small>Avril 2026 · Marseille</small><h3>Festival Music & Cinéma de Marseille</h3><p>Délégation Création Africa de l’Institut français (20 compositeurs africains), programme « Lab on Mars », table ronde « Composer pour l’image en Afrique ».</p></article></li><li class="jalon"><article><small>Nov. 2026 · Abidjan</small><h3>BOMLAAH, au YELAM’S</h3><p>La première édition : masterclass le jour, ciné-concert le soir.</p><img class="" src="img/bomlaah-saluts.jpg" alt="BOMLAAH, au YELAM’S" loading="lazy"></article></li><li class="jalon"><article><small>Déc. 2026 · Abidjan</small><h3>Masterclass à l’ESCA Ciné</h3><p>Musique de film et sound design, le 2 décembre.</p><img class="" src="img/affiche-esca.jpg" alt="Masterclass à l’ESCA Ciné" loading="lazy"></article></li></ol></div></section>
+<section class="s bloc " id="formations"><div class="large"><h2>Se former, sans cesse.</h2><div class="quatre">
+<article class="pave o"><b>2024</b><p>BOOST by SIMA · CNM Paris</p></article><article class="pave n"><b>2022</b><p>Wwise 101 · Audiokinetic</p></article>
+<article class="pave w"><b>2022</b><p>Songwriting · Berklee</p></article><article class="pave o"><b>2022</b><p>Music and social action · Yale</p></article></div></div></section>
 
-<section class="sec" style="padding-top:1rem"><div class="wrap split">
-  <div>
-    <p class="rv">MYLL Production conçoit et produit l’univers sonore des entreprises et des marques. Son expertise s’étend de la création d’identités sonores à la réalisation de bandes originales pour des films.</p>
-    <p class="rv d1">Aujourd’hui, MYLL Production s’inscrit dans une vision de structuration et de création de valeur dans les industries culturelles et créatives.</p>
-    <p class="rv d1">En 2026, la maison a produit BOMLAAH, un événement qui réunit musique et image : masterclass le jour, ciné-concert le soir.</p>
-    <div class="btns rv d2"><a class="btn plein" href="projets.html">Nos projets</a><a class="btn" href="contact.html">Nous contacter</a></div>
-  </div>
-  <div class="collage rv">
-    <img class="c1" data-speed="-0.04" src="img/ed1-cuivres2.jpg" alt="Les cuivres de l’orchestre sur la scène de BOMLAAH" width="1500" height="1000" loading="lazy">
-    <img class="c2" data-speed="0.14" src="img/bomlaah-public.jpg" alt="Le public de BOMLAAH" width="1500" height="1000" loading="lazy">
-    <svg class="badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cercle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#cercle">MYLL PRODUCTION · ABIDJAN · DEPUIS 2021 · </textPath></text><circle cx="60" cy="60" r="6"/></svg>
-  </div>
-</div></section>
-
-<section class="sec alt"><div class="wrap split">
-  <figure class="portrait rv">
-    <img src="img/illman-toure.jpg" alt="Illman Touré dans son studio, un tambour sous le bras" width="1000" height="793" loading="lazy">
-    <figcaption><b>Illman Touré</b><span>Fondateur · compositeur · alias Sir Heal</span><a href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Son site, Sir Heal ↗</a></figcaption>
-  </figure>
-  <div>
-    <div class="cue rv">Le fondateur</div>
-    <h2 class="rv d1">Illman Touré, <em>alias Sir Heal.</em></h2>
-    <p class="rv d2">Compositeur et sound designer basé à Abidjan, il fusionne héritage africain et technologies immersives pour créer des architectures sonores où le son devient un acteur narratif.</p>
-    <p class="rv d2">De l’identité de marque à la musique de film, il développe une signature hybride et moderne, toujours au service du récit.</p>
-    <div class="stats rv d3" style="grid-template-columns:repeat(3,1fr);margin-top:1.6rem"><div><b>6+</b><span>années d’expérience</span></div><div><b>30+</b><span>productions</span></div><div><b>7+</b><span>collaborations</span></div></div>
-  </div>
-</div></section>
-
-<section class="parcours" id="parcours" style="--n:7"><div class="parcours-pin">
-  <div class="parcours-tete wrap"><div><div class="cue">Parcours</div><h2>Une trajectoire <em>qui s’accélère.</em></h2></div><a class="passer" href="#apres-parcours">Passer ↓</a></div>
-  <ol class="piste">
-      <li class="etape">
-        <span class="ville" aria-hidden="true">Abidjan</span>
-        <div class="etape-in">
-          <div class="etape-txt"><time>Le début 2021 · Abidjan</time><h3>Naissance de MYLL Production</h3><p>Une maison de production phonographique ivoirienne.</p></div>
-          <div class="disque" aria-hidden="true"><i></i><b>2021<small>Abidjan</small></b></div>
-        </div>
-      </li>
-      <li class="etape">
-        <span class="ville" aria-hidden="true">Abidjan</span>
-        <div class="etape-in">
-          <div class="etape-txt"><time>Décembre 2024 · Abidjan</time><h3>Certification BOOST by SIMA × CNM Paris</h3><p>Parcours 360 des métiers des industries de la musique.</p></div>
-          <div class="disque" aria-hidden="true"><i></i><b>2024<small>Abidjan</small></b></div>
-        </div>
-      </li>
-      <li class="etape">
-        <span class="ville" aria-hidden="true">Dakar</span>
-        <div class="etape-in">
-          <div class="etape-txt"><time>Novembre 2025 · Dakar</time><h3>Résidence artistique</h3><p>KIM’ART SOUND × AFRIC’ART PROGRESS, avec l’Institut français de Paris.</p></div>
-          <div class="disque" aria-hidden="true"><i></i><b>2025<small>Dakar</small></b></div>
-        </div>
-      </li>
-      <li class="etape">
-        <span class="ville" aria-hidden="true">Abidjan</span>
-        <div class="etape-in">
-          <div class="etape-txt"><time>Mars 2026 · Abidjan</time><h3>Avant-première d’<em>Allah n’est pas obligé</em></h3><p>Long métrage de Zaven Najjar, distribué par Pathé dans 8 pays africains.</p></div>
-          <div class="disque" aria-hidden="true"><i></i><b>2026<small>Abidjan</small></b></div>
-        </div>
-      </li>
-      <li class="etape">
-        <span class="ville" aria-hidden="true">Marseille</span>
-        <div class="etape-in">
-          <div class="etape-txt"><time>Avril 2026 · Marseille</time><h3>Festival Music &amp; Cinéma de Marseille</h3><p>Délégation Création Africa de l’Institut français (20 compositeurs africains), programme « Lab on Mars », table ronde « Composer pour l’image en Afrique ».</p></div>
-          <div class="disque" aria-hidden="true"><i></i><b>2026<small>Marseille</small></b></div>
-        </div>
-      </li>
-      <li class="etape">
-        <span class="ville" aria-hidden="true">Abidjan</span>
-        <div class="etape-in">
-          <div class="etape-txt"><time>Novembre 2026 · Abidjan</time><h3>BOMLAAH, au YELAM’S</h3><p>La première édition : masterclass le jour, ciné-concert le soir.</p></div>
-          <figure class="pochette"><img src="img/bomlaah-saluts.jpg" alt="Les saluts à la fin du ciné-concert BOMLAAH" loading="lazy"></figure>
-        </div>
-      </li>
-      <li class="etape">
-        <span class="ville" aria-hidden="true">Abidjan</span>
-        <div class="etape-in">
-          <div class="etape-txt"><time>Décembre 2026 · Abidjan</time><h3>Masterclass à l’ESCA Ciné</h3><p>Musique de film et sound design, le 2 décembre.</p></div>
-          <figure class="pochette"><img src="img/affiche-esca.jpg" alt="Affiche de la masterclass Musique de film et sound design à l’ESCA Ciné" loading="lazy"></figure>
-        </div>
-      </li>
-  </ol>
-  <div class="portee wrap" role="group" aria-label="Aller à une étape"><button type="button" style="--h:18px" aria-label="Le début 2021, Abidjan"><i></i><span>Le début 2021</span></button><button type="button" style="--h:6px" aria-label="Décembre 2024, Abidjan"><i></i><span>Déc. 2024</span></button><button type="button" style="--h:24px" aria-label="Novembre 2025, Dakar"><i></i><span>Nov. 2025</span></button><button type="button" style="--h:10px" aria-label="Mars 2026, Abidjan"><i></i><span>Mars 2026</span></button><button type="button" style="--h:0px" aria-label="Avril 2026, Marseille"><i></i><span>Avril 2026</span></button><button type="button" style="--h:14px" aria-label="Novembre 2026, Abidjan"><i></i><span>Nov. 2026</span></button><button type="button" style="--h:4px" aria-label="Décembre 2026, Abidjan"><i></i><span>Déc. 2026</span></button></div>
-</div></section>
-<div id="apres-parcours"></div>
-
-<section class="sec alt"><div class="wrap">
-  <div class="cue rv">Formations</div>
-  <h2 class="rv d1">Se former, <em>sans cesse.</em></h2>
-  <div class="chips rv d2"><span><b>2024</b> BOOST by SIMA · CNM Paris</span><span><b>2022</b> Wwise 101 · Audiokinetic</span><span><b>2022</b> Songwriting · Berklee</span><span><b>2022</b> Music and social action · Yale</span></div>
-</div></section>
-<a class="suite" href="services.html">
-  <span class="suite-cadre"><img src="img/ed1-expert.jpg" alt="" width="1500" height="1000" loading="lazy"></span>
-  <span class="suite-mot" aria-hidden="true"><span style="--k:0">S</span><span style="--k:1">e</span><span style="--k:2">r</span><span style="--k:3">v</span><span style="--k:4">i</span><span style="--k:5">c</span><span style="--k:6">e</span><span style="--k:7">s</span></span>
-  <span class="suite-txt"><small>Piste suivante · 03 / 07</small><b>Nos services <em>→</em></b></span>
-</a>
-</main>
-<ol class="rail" aria-label="Parcours du site"><li><a href="index.html"><span>Accueil</span><i></i></a></li><li><a href="qui-sommes-nous.html" aria-current="page"><span>Qui sommes-nous ?</span><i></i></a></li><li><a href="services.html"><span>Nos services</span><i></i></a></li><li><a href="projets.html"><span>Nos projets</span><i></i></a></li><li><a href="banque-de-sons.html"><span>Banque de sons</span><i></i></a></li><li><a href="ils-nous-ont-fait-confiance.html"><span>Ils nous font confiance</span><i></i></a></li><li><a href="contact.html"><span>Contact</span><i></i></a></li></ol>
-<footer>
-  <div class="wrap">
-    <div class="foot-g">
-      <div>
-        <img src="logos/myll-production-blanc.png" alt="MYLL Production" width="78" height="56" loading="lazy">
-        <p>Production phonographique ivoirienne. Identités sonores, musiques de films et accompagnement d’artistes.</p>
-      </div>
-      <ul aria-label="Sites partenaires">
-        <li><a href="https://bomlaah.com" target="_blank" rel="noopener">bomlaah.com ↗</a></li>
-        <li><a href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal, site d’Illman Touré ↗</a></li>
-      </ul>
-      <ul aria-label="Pages">
-        <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div class="copy"><span>© 2021–2026 MYLL Production · Abidjan, Côte d’Ivoire</span><span>Tous droits réservés</span></div>
-  </div>
+<footer class="fin">
+  <a class="suivant" href="services.html"><small>Scène suivante</small>Nos services →</a>
+  <div class="scene3d fin3d" id="scene3d-fin"><img src="logos/myll-production.png" alt="MYLL Production" loading="lazy"></div>
+  <p class="slogan">Music to stand out</p>
+  <nav aria-label="Pages du site"><a href="qui-sommes-nous.html">Qui sommes-nous ?</a><a href="services.html">Nos services</a><a href="projets.html">Nos projets</a><a href="banque-de-sons.html">Banque de sons</a><a href="ils-nous-ont-fait-confiance.html">Ils nous ont fait confiance</a><a href="contact.html">Contact</a></nav>
+  <small>© 2021–2026 MYLL Production · Abidjan</small>
 </footer>
-<script src="assets/sons.js"></script>
-<script src="assets/site.js"></script>
-<script src="assets/music.js"></script>
-<script src="assets/piano.js"></script>
-<script src="assets/stage.js"></script>
-<script src="assets/depth.js"></script>
-<script src="assets/scene.js"></script>
-<script src="assets/parcours.js"></script>
-<script src="assets/trajet.js"></script>
-<script src="assets/methode.js"></script>
-
+</main>
+<script>window.MYLL_ENTRE = true;</script>
+<script src="assets/corde-son.js"></script>
+<script src="assets/corde.js"></script>
+<script src="assets/commun.js"></script>
+<script src="assets/relief.js"></script>
+<script type="module" src="assets/logo3d.js"></script>
 </body>
 </html>

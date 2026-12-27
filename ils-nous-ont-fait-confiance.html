@@ -4,94 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ils nous ont fait confiance — MYLL Production</title>
-<meta name="description" content="Les marques, institutions et structures culturelles qui ont collaboré avec MYLL Production et Illman Touré.">
-<meta name="theme-color" content="#0b0907">
-<meta property="og:title" content="Ils nous ont fait confiance — MYLL Production">
-<meta property="og:description" content="Les marques, institutions et structures culturelles qui ont collaboré avec MYLL Production et Illman Touré.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
+<meta name="description" content="Marques, institutions et structures culturelles avec lesquelles nous avons collaboré.">
+<meta name="theme-color" content="#fcfbfc">
 <link rel="icon" href="logos/myll-production.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/corde.css">
+<link rel="stylesheet" href="assets/relief.css">
+<link rel="stylesheet" href="assets/pages.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head>
-<body>
-<div id="glow" aria-hidden="true"></div>
-<a class="skip" href="#main">Aller au contenu</a>
-<header id="nav">
-  <div class="wrap nav-in">
-    <a class="logo" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production-blanc.png" alt="MYLL Production" width="64" height="46"></a>
-    <div class="nav-r"><button class="son-btn" id="son" type="button" aria-pressed="false" aria-label="Activer l’ambiance sonore"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="t">Ambiance</span></button></div>
-    <nav aria-label="Navigation principale">
-      <ul id="links"><li><a href="index.html">Accueil</a></li><li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html" aria-current="page">Ils nous font confiance</a></li><li><a class="cta" href="contact.html">Contact</a></li></ul>
-    </nav>
-    <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
-  </div>
-</header>
-<main id="main">
-<section class="scene"><img class="bg" src="img/ed1-sourires.jpg" alt="" width="1500" height="1000" fetchpriority="high"><div class="mot" aria-hidden="true"><span style="--k:0">M</span><span style="--k:1">e</span><span style="--k:2">r</span><span style="--k:3">c</span><span style="--k:4">i</span></div><img class="fg" src="img/fg-ed1-sourires.webp" alt="" width="1500" height="1000"><div class="voile"></div>
-<div class="wrap">
-  <div class="cue rv">Ils nous ont fait confiance</div>
-  <h1 class="rv d1">Des partenaires <em>engagés.</em></h1>
-  <p class="lead rv d2">Marques, institutions et structures culturelles avec lesquelles nous avons collaboré.</p>
-</div>
-<div class="touches" aria-hidden="true"></div>
+<body class="interieure">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="tete"><a class="marque" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production.png" alt="MYLL Production" width="70" height="50"></a></header>
+<main>
+<section class="s une" id="une">
+  <div class="scene3d petit" id="scene3d"><img src="logos/myll-production.png" alt="MYLL Production"></div>
+  <h1 class="titre-p" id="titre-p">Ils nous ont fait confiance</h1>
+  <canvas class="corde" id="c-une" aria-hidden="true"></canvas>
+  <p class="chapo" id="contenu">Marques, institutions et structures culturelles avec lesquelles nous avons collaboré.</p>
 </section>
+<section class="s bloc " id="partenaires"><div class="large"><h2>Partenaires de BOMLAAH.</h2><ul class="logos"><li><img class="" src="logos/ministere-culture-francophonie.png" alt="Ministère de la Culture et de la Francophonie" loading="lazy"></li><li><img class="" src="logos/yelams-couleur.png" alt="YELAM’S Créative" loading="lazy"></li><li><img class="" src="logos/cote-d-ivoire-cinema.png" alt="Côte d’Ivoire Cinéma" loading="lazy"></li><li><img class="" src="logos/majestic-cinema.png" alt="Majestic Cinéma" loading="lazy"></li><li><img class="" src="logos/booya-studios.png" alt="Booya Studios" loading="lazy"></li><li><img class="" src="logos/yeshu-agency.png" alt="Yeshu Agency" loading="lazy"></li><li><img class="" src="logos/matoo.png" alt="Matoo" loading="lazy"></li><li><img class="" src="logos/efees.png" alt="Agence EFFEES" loading="lazy"></li><li><img class="" src="logos/insaac.png" alt="INSAAC" loading="lazy"></li><li><img class="" src="logos/baab.png" alt="BAAB" loading="lazy"></li><li><img class="" src="logos/ldf-groupe.png" alt="LDF Groupe, Librairie de France" loading="lazy"></li></ul></div></section>
+<div class="bande" aria-hidden="true"><div><span>GNA Assurances</span><i></i><span>Vinci Group</span><i></i><span>THOG Agency</span><i></i><span>BBL Energy Drink</span><i></i><span>MDA Thérapie</span><i></i><span>SNKA</span><i></i><span>BRVM</span><i></i><span>Corlay</span><i></i><span>GNA Assurances</span><i></i><span>Vinci Group</span><i></i><span>THOG Agency</span><i></i><span>BBL Energy Drink</span><i></i><span>MDA Thérapie</span><i></i><span>SNKA</span><i></i><span>BRVM</span><i></i><span>Corlay</span><i></i></div></div><section class="s bloc " id="marques"><div class="large"><h2>Marques et entreprises.</h2><ul class="noms"><li>GNA Assurances</li><li>Vinci Group</li><li>THOG Agency</li><li>BBL Energy Drink</li><li>MDA Thérapie</li><li>SNKA</li><li>BRVM</li><li>Corlay</li></ul></div></section>
+<section class="s bloc " id="ensemble"><div class="large"><div class="duo"><img class="cliche" src="img/bomlaah-ciel.jpg" alt="BOMLAAH en plein air" loading="lazy"><div><h2>Une filière qui se structure.</h2><p>Du film institutionnel au long métrage, de la marque au festival, nous construisons des collaborations durables avec celles et ceux qui font vivre les industries culturelles et créatives.</p><a class="b plein" href="contact.html">Collaborer avec nous</a></div></div></div></section>
 
-<section class="sec" style="padding-top:1rem"><div class="wrap">
-  <div class="cue rv">Marques et entreprises</div>
-  <div class="marques rv"><span>GNA Assurances</span><span>Vinci Group</span><span>THOG Agency</span><span>BBL Energy Drink</span><span>MDA Thérapie</span><span>SNKA</span><span>BRVM</span><span>Corlay</span></div>
-
-  <div class="cue rv" style="margin-top:3.5rem">Partenaires de BOMLAAH</div>
-  <ul class="logos rv" style="margin-top:1.2rem"><li><img src="logos/ministere-culture-francophonie.png" alt="Ministère de la Culture et de la Francophonie" loading="lazy"></li><li><img src="logos/cote-d-ivoire-cinema.png" alt="Côte d’Ivoire Cinéma" loading="lazy"></li><li><img src="logos/yelams-couleur.png" alt="YELAM’S Créative" loading="lazy"></li><li><img src="logos/majestic-cinema.png" alt="Majestic Cinéma" loading="lazy"></li><li><img src="logos/efees.png" alt="EFEES" loading="lazy"></li><li><img src="logos/yeshu-agency.png" alt="Yeshu Agency" loading="lazy"></li><li><img src="logos/matoo.png" alt="Matoo" loading="lazy"></li><li><img src="logos/booya-studios.png" alt="Booya Studios" loading="lazy"></li></ul>
-
-  <div class="split" style="margin-top:4rem">
-    <figure class="media  rv"><img src="img/bomlaah-ciel.jpg" alt="Le public pendant une masterclass de BOMLAAH" width="1500" height="1000" loading="lazy"></figure>
-    <div>
-      <div class="cue rv">Ensemble</div>
-      <h2 class="rv d1">Une filière <em>qui se structure.</em></h2>
-      <p class="rv d2">Du film institutionnel au long métrage, de la marque au festival, nous construisons des collaborations durables avec celles et ceux qui font vivre les industries culturelles et créatives.</p>
-      <div class="btns rv d3"><a class="btn plein" href="contact.html">Collaborer avec nous</a></div>
-    </div>
-  </div>
-</div></section>
-<a class="suite" href="contact.html">
-  <span class="suite-cadre"><img src="img/illman-toure.jpg" alt="" width="1500" height="1000" loading="lazy"></span>
-  <span class="suite-mot" aria-hidden="true"><span style="--k:0">B</span><span style="--k:1">o</span><span style="--k:2">n</span><span style="--k:3">j</span><span style="--k:4">o</span><span style="--k:5">u</span><span style="--k:6">r</span></span>
-  <span class="suite-txt"><small>Piste suivante · 07 / 07</small><b>Contact <em>→</em></b></span>
-</a>
-</main>
-<ol class="rail" aria-label="Parcours du site"><li><a href="index.html"><span>Accueil</span><i></i></a></li><li><a href="qui-sommes-nous.html"><span>Qui sommes-nous ?</span><i></i></a></li><li><a href="services.html"><span>Nos services</span><i></i></a></li><li><a href="projets.html"><span>Nos projets</span><i></i></a></li><li><a href="banque-de-sons.html"><span>Banque de sons</span><i></i></a></li><li><a href="ils-nous-ont-fait-confiance.html" aria-current="page"><span>Ils nous font confiance</span><i></i></a></li><li><a href="contact.html"><span>Contact</span><i></i></a></li></ol>
-<footer>
-  <div class="wrap">
-    <div class="foot-g">
-      <div>
-        <img src="logos/myll-production-blanc.png" alt="MYLL Production" width="78" height="56" loading="lazy">
-        <p>Production phonographique ivoirienne. Identités sonores, musiques de films et accompagnement d’artistes.</p>
-      </div>
-      <ul aria-label="Sites partenaires">
-        <li><a href="https://bomlaah.com" target="_blank" rel="noopener">bomlaah.com ↗</a></li>
-        <li><a href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal, site d’Illman Touré ↗</a></li>
-      </ul>
-      <ul aria-label="Pages">
-        <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div class="copy"><span>© 2021–2026 MYLL Production · Abidjan, Côte d’Ivoire</span><span>Tous droits réservés</span></div>
-  </div>
+<footer class="fin">
+  <a class="suivant" href="contact.html"><small>Scène suivante</small>Contact →</a>
+  <div class="scene3d fin3d" id="scene3d-fin"><img src="logos/myll-production.png" alt="MYLL Production" loading="lazy"></div>
+  <p class="slogan">Music to stand out</p>
+  <nav aria-label="Pages du site"><a href="qui-sommes-nous.html">Qui sommes-nous ?</a><a href="services.html">Nos services</a><a href="projets.html">Nos projets</a><a href="banque-de-sons.html">Banque de sons</a><a href="ils-nous-ont-fait-confiance.html">Ils nous ont fait confiance</a><a href="contact.html">Contact</a></nav>
+  <small>© 2021–2026 MYLL Production · Abidjan</small>
 </footer>
-<script src="assets/sons.js"></script>
-<script src="assets/site.js"></script>
-<script src="assets/music.js"></script>
-<script src="assets/piano.js"></script>
-<script src="assets/stage.js"></script>
-<script src="assets/depth.js"></script>
-<script src="assets/scene.js"></script>
-<script src="assets/parcours.js"></script>
-<script src="assets/trajet.js"></script>
-<script src="assets/methode.js"></script>
-
+</main>
+<script>window.MYLL_ENTRE = true;</script>
+<script src="assets/corde-son.js"></script>
+<script src="assets/corde.js"></script>
+<script src="assets/commun.js"></script>
+<script src="assets/relief.js"></script>
+<script type="module" src="assets/logo3d.js"></script>
 </body>
 </html>

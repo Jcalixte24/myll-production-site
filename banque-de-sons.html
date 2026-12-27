@@ -4,109 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Banque de sons — MYLL Production</title>
-<meta name="description" content="La banque de sons de MYLL Production : jingles, ambiances et sons disponibles.">
-<meta name="theme-color" content="#0b0907">
-<meta property="og:title" content="Banque de sons — MYLL Production">
-<meta property="og:description" content="La banque de sons de MYLL Production : jingles, ambiances et sons disponibles.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
+<meta name="description" content="Écoutez les sons proposés par MYLL Production et contactez-nous pour les obtenir.">
+<meta name="theme-color" content="#fcfbfc">
 <link rel="icon" href="logos/myll-production.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/corde.css">
+<link rel="stylesheet" href="assets/relief.css">
+<link rel="stylesheet" href="assets/pages.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head>
-<body>
-<div id="glow" aria-hidden="true"></div>
-<a class="skip" href="#main">Aller au contenu</a>
-<header id="nav">
-  <div class="wrap nav-in">
-    <a class="logo" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production-blanc.png" alt="MYLL Production" width="64" height="46"></a>
-    <div class="nav-r"><button class="son-btn" id="son" type="button" aria-pressed="false" aria-label="Activer l’ambiance sonore"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="t">Ambiance</span></button></div>
-    <nav aria-label="Navigation principale">
-      <ul id="links"><li><a href="index.html">Accueil</a></li><li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html" aria-current="page">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li><li><a class="cta" href="contact.html">Contact</a></li></ul>
-    </nav>
-    <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
-  </div>
-</header>
-<main id="main">
-<section class="scene"><img class="bg" src="img/ed1-panel.jpg" alt="" width="1500" height="1000" fetchpriority="high"><div class="mot" aria-hidden="true"><span style="--k:0">S</span><span style="--k:1">o</span><span style="--k:2">n</span><span style="--k:3">s</span></div><img class="fg" src="img/fg-ed1-panel.webp" alt="" width="1500" height="1000"><div class="voile"></div>
-<div class="wrap">
-  <div class="cue rv">Banque de sons</div>
-  <h1 class="rv d1">Les sons <em>disponibles.</em></h1>
-  <p class="lead rv d2">Écoutez les sons proposés par MYLL Production et contactez-nous pour les obtenir.</p>
-</div>
-<div class="touches" aria-hidden="true"></div>
+<body class="interieure">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="tete"><a class="marque" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production.png" alt="MYLL Production" width="70" height="50"></a></header>
+<main>
+<section class="s une" id="une">
+  <div class="scene3d petit" id="scene3d"><img src="logos/myll-production.png" alt="MYLL Production"></div>
+  <h1 class="titre-p" id="titre-p">Banque de sons</h1>
+  <canvas class="corde" id="c-une" aria-hidden="true"></canvas>
+  <p class="chapo" id="contenu">Écoutez les sons proposés par MYLL Production et contactez-nous pour les obtenir.</p>
 </section>
+<section class="s bloc " id="pads"><div class="large"><h2>Touchez, écoutez.</h2><p class="centre">Ces extraits sont des maquettes générées dans votre navigateur, en attendant la sélection de la banque.</p><div class="pads"><button type="button" class="pad o" data-son="jingle"><span class="onde"></span>Jingle radio</button><button type="button" class="pad n" data-son="logo"><span class="onde"></span>Logo sonore</button><button type="button" class="pad w" data-son="percu"><span class="onde"></span>Percussions</button><button type="button" class="pad o" data-son="kora"><span class="onde"></span>Kora</button><button type="button" class="pad n" data-son="tension"><span class="onde"></span>Tension de film</button><button type="button" class="pad w" data-son="nappe"><span class="onde"></span>Nappe douce</button><button type="button" class="pad o" data-son="balafon"><span class="onde"></span>Balafon</button><button type="button" class="pad n" data-son="basse"><span class="onde"></span>Basse</button></div><p class="centre"><a class="b plein" href="https://wa.me/2250102529724?text=Bonjour%20MYLL%20Production%2C%20je%20cherche%20un%20son%20%3A%20" target="_blank" rel="noopener">Demander un son</a></p></div></section>
+<div class="bande" aria-hidden="true"><div><span>Jingles</span><i></i><span>Ambiances</span><i></i><span>Percussions</span><i></i><span>Cordes</span><i></i><span>Bruitages</span><i></i><span>Jingles</span><i></i><span>Ambiances</span><i></i><span>Percussions</span><i></i><span>Cordes</span><i></i><span>Bruitages</span><i></i></div></div><section class="s bloc " id="piano"><div class="large"><h2>Le piano, au bout des doigts.</h2><p class="centre">Touchez les touches, ou jouez au clavier de votre ordinateur : A W S E D F T G Y H U J K O L P M.</p>
+<p class="centre"><button class="b plein" id="piano-demo" type="button" aria-pressed="false">▶ Écouter un morceau</button></p>
+<div class="piano-scene" id="piano-scene"><canvas id="notes" aria-hidden="true"></canvas><div class="keys" id="keys" role="group" aria-label="Clavier de piano, deux octaves"></div></div></div></section>
 
-<section class="sec" style="padding-top:1rem"><div class="wrap">
-  <div id="filtres" class="filtres" role="group" aria-label="Filtrer par catégorie" hidden></div>
-  <div id="sons" class="sons" aria-live="polite"></div>
-  <div id="sons-vide" class="vide-etat rv">
-    <div class="onde" aria-hidden="true"><i style="--h:10px"></i><i style="--h:22px"></i><i style="--h:34px"></i><i style="--h:18px"></i><i style="--h:40px"></i><i style="--h:26px"></i><i style="--h:14px"></i><i style="--h:36px"></i><i style="--h:20px"></i><i style="--h:30px"></i><i style="--h:12px"></i><i style="--h:24px"></i><i style="--h:38px"></i><i style="--h:16px"></i><i style="--h:28px"></i></div>
-    <h3>La banque de sons arrive bientôt</h3>
-    <p>Nous préparons la sélection des sons disponibles. En attendant, dites-nous ce que vous cherchez.</p>
-    <div class="btns" style="justify-content:center"><a class="btn plein" href="contact.html">Demander un son</a></div>
-  </div>
-</div></section>
-<section class="piano-sec" id="piano"><div class="wrap">
-  <div class="piano-top">
-    <div>
-      <div class="cue rv">Studio · à vous de jouer</div>
-      <h2 class="rv d1">Le piano, <em>au bout des doigts.</em></h2>
-      <p class="lead rv d2">Touchez les touches, ou jouez au clavier de votre ordinateur. Chaque note est générée dans votre navigateur.</p>
-    </div>
-    <div class="piano-btns rv d2">
-      <button class="btn plein" id="piano-demo" type="button" aria-pressed="false">▶ Écouter un morceau</button>
-    </div>
-  </div>
-  <div class="piano-scene rv d1" id="piano-scene">
-    <canvas id="notes" aria-hidden="true"></canvas>
-    <div class="keys" id="keys" role="group" aria-label="Clavier de piano, deux octaves"></div>
-  </div>
-  <div class="mixer" id="mixer" role="group" aria-label="Table de mixage du morceau">
-    <label><span>Piano</span><input type="range" min="0" max="100" value="100" data-bus="piano" aria-label="Volume du piano"></label>
-    <label><span>Basse</span><input type="range" min="0" max="100" value="70" data-bus="bass" aria-label="Volume de la basse"></label>
-    <label><span>Nappe</span><input type="range" min="0" max="100" value="55" data-bus="pad" aria-label="Volume de la nappe"></label>
-  </div>
-  <p class="piano-hint" style="margin-top:1.4rem">Clavier : A W S E D F T G Y H U J K O L P M · Le son ne démarre qu’après votre premier geste.</p>
-</div></section>
-<a class="suite" href="ils-nous-ont-fait-confiance.html">
-  <span class="suite-cadre"><img src="img/ed1-sourires.jpg" alt="" width="1500" height="1000" loading="lazy"></span>
-  <span class="suite-mot" aria-hidden="true"><span style="--k:0">M</span><span style="--k:1">e</span><span style="--k:2">r</span><span style="--k:3">c</span><span style="--k:4">i</span></span>
-  <span class="suite-txt"><small>Piste suivante · 06 / 07</small><b>Ils nous font confiance <em>→</em></b></span>
-</a>
-</main>
-<ol class="rail" aria-label="Parcours du site"><li><a href="index.html"><span>Accueil</span><i></i></a></li><li><a href="qui-sommes-nous.html"><span>Qui sommes-nous ?</span><i></i></a></li><li><a href="services.html"><span>Nos services</span><i></i></a></li><li><a href="projets.html"><span>Nos projets</span><i></i></a></li><li><a href="banque-de-sons.html" aria-current="page"><span>Banque de sons</span><i></i></a></li><li><a href="ils-nous-ont-fait-confiance.html"><span>Ils nous font confiance</span><i></i></a></li><li><a href="contact.html"><span>Contact</span><i></i></a></li></ol>
-<footer>
-  <div class="wrap">
-    <div class="foot-g">
-      <div>
-        <img src="logos/myll-production-blanc.png" alt="MYLL Production" width="78" height="56" loading="lazy">
-        <p>Production phonographique ivoirienne. Identités sonores, musiques de films et accompagnement d’artistes.</p>
-      </div>
-      <ul aria-label="Sites partenaires">
-        <li><a href="https://bomlaah.com" target="_blank" rel="noopener">bomlaah.com ↗</a></li>
-        <li><a href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal, site d’Illman Touré ↗</a></li>
-      </ul>
-      <ul aria-label="Pages">
-        <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div class="copy"><span>© 2021–2026 MYLL Production · Abidjan, Côte d’Ivoire</span><span>Tous droits réservés</span></div>
-  </div>
+<footer class="fin">
+  <a class="suivant" href="ils-nous-ont-fait-confiance.html"><small>Scène suivante</small>Ils nous ont fait confiance →</a>
+  <div class="scene3d fin3d" id="scene3d-fin"><img src="logos/myll-production.png" alt="MYLL Production" loading="lazy"></div>
+  <p class="slogan">Music to stand out</p>
+  <nav aria-label="Pages du site"><a href="qui-sommes-nous.html">Qui sommes-nous ?</a><a href="services.html">Nos services</a><a href="projets.html">Nos projets</a><a href="banque-de-sons.html">Banque de sons</a><a href="ils-nous-ont-fait-confiance.html">Ils nous ont fait confiance</a><a href="contact.html">Contact</a></nav>
+  <small>© 2021–2026 MYLL Production · Abidjan</small>
 </footer>
-<script src="assets/sons.js"></script>
-<script src="assets/site.js"></script>
-<script src="assets/music.js"></script>
+</main>
+<script>window.MYLL_ENTRE = true;</script>
+<script src="assets/corde-son.js"></script>
+<script src="assets/corde.js"></script>
 <script src="assets/piano.js"></script>
-<script src="assets/stage.js"></script>
-<script src="assets/depth.js"></script>
-<script src="assets/scene.js"></script>
-<script src="assets/parcours.js"></script>
-<script src="assets/trajet.js"></script>
-<script src="assets/methode.js"></script>
-
+<script src="assets/commun.js"></script>
+<script src="assets/relief.js"></script>
+<script type="module" src="assets/logo3d.js"></script>
 </body>
 </html>

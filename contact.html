@@ -4,97 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Contact — MYLL Production</title>
-<meta name="description" content="Contactez MYLL Production à Abidjan pour un projet de musique de film, d’identité sonore ou de production artistique.">
-<meta name="theme-color" content="#0b0907">
-<meta property="og:title" content="Contact — MYLL Production">
-<meta property="og:description" content="Contactez MYLL Production à Abidjan pour un projet de musique de film, d’identité sonore ou de production artistique.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
+<meta name="description" content="Décrivez votre projet : nous vous répondons rapidement, sous 48 h.">
+<meta name="theme-color" content="#fcfbfc">
 <link rel="icon" href="logos/myll-production.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/corde.css">
+<link rel="stylesheet" href="assets/relief.css">
+<link rel="stylesheet" href="assets/pages.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head>
-<body>
-<div id="glow" aria-hidden="true"></div>
-<a class="skip" href="#main">Aller au contenu</a>
-<header id="nav">
-  <div class="wrap nav-in">
-    <a class="logo" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production-blanc.png" alt="MYLL Production" width="64" height="46"></a>
-    <div class="nav-r"><button class="son-btn" id="son" type="button" aria-pressed="false" aria-label="Activer l’ambiance sonore"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="t">Ambiance</span></button></div>
-    <nav aria-label="Navigation principale">
-      <ul id="links"><li><a href="index.html">Accueil</a></li><li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li><li><a class="cta" href="contact.html" aria-current="page">Contact</a></li></ul>
-    </nav>
-    <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
-  </div>
-</header>
-<main id="main">
-<section class="scene seul"><div class="mot" aria-hidden="true"><span style="--k:0">B</span><span style="--k:1">o</span><span style="--k:2">n</span><span style="--k:3">j</span><span style="--k:4">o</span><span style="--k:5">u</span><span style="--k:6">r</span></div><img class="fg solo" src="img/illman-cutout.png" alt="" width="900" height="713"><div class="voile"></div>
-<div class="wrap">
-  <div class="cue rv">Contact</div>
-  <h1 class="rv d1">Écrivons <em>ensemble.</em></h1>
-  <p class="lead rv d2">Décrivez votre projet : nous vous répondons rapidement, sous 48 h.</p>
-</div>
-<div class="touches" aria-hidden="true"></div>
+<body class="interieure">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="tete"><a class="marque" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production.png" alt="MYLL Production" width="70" height="50"></a></header>
+<main>
+<section class="s une" id="une">
+  <div class="scene3d petit" id="scene3d"><img src="logos/myll-production.png" alt="MYLL Production"></div>
+  <h1 class="titre-p" id="titre-p">Écrivons ensemble.</h1>
+  <canvas class="corde" id="c-une" aria-hidden="true"></canvas>
+  <p class="chapo" id="contenu">Décrivez votre projet : nous vous répondons rapidement, sous 48 h.</p>
 </section>
+<section class="s bloc " id="ecrire"><div class="large"><div class="duo"><form id="contact-form" class="formulaire"><h2>Votre projet.</h2>
+<label>Nom<input name="nom" autocomplete="name" required></label><label>Structure (facultatif)<input name="structure" autocomplete="organization"></label>
+<label>Votre besoin<select name="besoin"><option>Cinéma</option><option>Entreprise</option><option>Artiste</option><option>Banque de sons</option><option>Autre</option></select></label>
+<label>Message<textarea name="message" rows="5" required></textarea></label><button class="b plein" type="submit">Envoyer via WhatsApp</button><p>Le message s’ouvre dans WhatsApp, rien n’est enregistré sur le site.</p></form>
+<div class="pave n coord"><h3>Illman Touré</h3><p>Fondateur · compositeur</p><p><small>Ville</small>Abidjan, Côte d’Ivoire</p>
+<p><small>WhatsApp</small><a href="https://wa.me/2250102529724" target="_blank" rel="noopener">+225 01 02 52 97 24 ↗</a></p>
+<p><small>Réseaux</small><a href="https://www.instagram.com/_sir_heal" target="_blank" rel="noopener">Instagram ↗</a> · <a href="https://www.linkedin.com/in/illman-tour%C3%A9-973a52bb/" target="_blank" rel="noopener">LinkedIn ↗</a></p>
+<p><small>Nos sites</small><a href="https://bomlaah.com" target="_blank" rel="noopener">bomlaah.com ↗</a> · <a href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal ↗</a></p>
+<a class="b plein" href="index.html#contact">● Laisser un message vocal</a></div></div></div></section>
 
-<section class="sec" style="padding-top:1rem"><div class="wrap contact-g">
-  <div class="rv">
-    <figure class="portrait" style="margin-bottom:2.2rem"><img src="img/illman-toure.jpg" alt="Illman Touré dans son studio" width="1000" height="793" loading="lazy"><figcaption><b>Illman Touré</b><span>Fondateur · compositeur</span></figcaption></figure>
-    <div class="ligne-c"><div><small>Ville</small>Abidjan, Côte d’Ivoire</div></div>
-    <div class="ligne-c"><div><small>WhatsApp</small><a href="https://wa.me/2250102529724" target="_blank" rel="noopener">+225 01 02 52 97 24 ↗</a></div></div>
-    <div class="ligne-c"><div><small>Réseaux</small><a href="https://www.instagram.com/_sir_heal" target="_blank" rel="noopener">Instagram ↗</a> · <a href="https://www.linkedin.com/in/illman-tour%C3%A9-973a52bb/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
-    <div class="ligne-c"><div><small>Nos sites</small><a href="https://bomlaah.com" target="_blank" rel="noopener">bomlaah.com ↗</a> · <a href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal ↗</a></div></div>
-  </div>
-  <form id="contact-form" class="rv d1" novalidate>
-    <label>Nom<input name="nom" autocomplete="name" required></label>
-    <label>Structure (facultatif)<input name="structure" autocomplete="organization"></label>
-    <label>Votre besoin
-      <select name="besoin"><option>Cinéma</option><option>Entreprise</option><option>Artiste</option><option>Banque de sons</option><option>Autre</option></select>
-    </label>
-    <label>Message<textarea name="message" required></textarea></label>
-    <p class="err" id="form-err" role="alert"></p>
-    <button class="btn plein" type="submit">Envoyer via WhatsApp</button>
-    <p class="note">Le message s’ouvre dans WhatsApp, rien n’est enregistré sur le site.</p>
-  </form>
-</div></section>
-<a class="suite" href="index.html">
-  <span class="suite-cadre"><img src="img/illman-toure.jpg" alt="" width="1500" height="1000" loading="lazy"></span>
-  <span class="suite-mot" aria-hidden="true"><span style="--k:0">A</span><span style="--k:1">c</span><span style="--k:2">c</span><span style="--k:3">u</span><span style="--k:4">e</span><span style="--k:5">i</span><span style="--k:6">l</span></span>
-  <span class="suite-txt"><small>Fin du parcours · réécouter</small><b>Accueil <em>→</em></b></span>
-</a>
-</main>
-<ol class="rail" aria-label="Parcours du site"><li><a href="index.html"><span>Accueil</span><i></i></a></li><li><a href="qui-sommes-nous.html"><span>Qui sommes-nous ?</span><i></i></a></li><li><a href="services.html"><span>Nos services</span><i></i></a></li><li><a href="projets.html"><span>Nos projets</span><i></i></a></li><li><a href="banque-de-sons.html"><span>Banque de sons</span><i></i></a></li><li><a href="ils-nous-ont-fait-confiance.html"><span>Ils nous font confiance</span><i></i></a></li><li><a href="contact.html" aria-current="page"><span>Contact</span><i></i></a></li></ol>
-<footer>
-  <div class="wrap">
-    <div class="foot-g">
-      <div>
-        <img src="logos/myll-production-blanc.png" alt="MYLL Production" width="78" height="56" loading="lazy">
-        <p>Production phonographique ivoirienne. Identités sonores, musiques de films et accompagnement d’artistes.</p>
-      </div>
-      <ul aria-label="Sites partenaires">
-        <li><a href="https://bomlaah.com" target="_blank" rel="noopener">bomlaah.com ↗</a></li>
-        <li><a href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal, site d’Illman Touré ↗</a></li>
-      </ul>
-      <ul aria-label="Pages">
-        <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div class="copy"><span>© 2021–2026 MYLL Production · Abidjan, Côte d’Ivoire</span><span>Tous droits réservés</span></div>
-  </div>
+<footer class="fin">
+  <a class="suivant" href="index.html"><small>Scène suivante</small>Accueil →</a>
+  <div class="scene3d fin3d" id="scene3d-fin"><img src="logos/myll-production.png" alt="MYLL Production" loading="lazy"></div>
+  <p class="slogan">Music to stand out</p>
+  <nav aria-label="Pages du site"><a href="qui-sommes-nous.html">Qui sommes-nous ?</a><a href="services.html">Nos services</a><a href="projets.html">Nos projets</a><a href="banque-de-sons.html">Banque de sons</a><a href="ils-nous-ont-fait-confiance.html">Ils nous ont fait confiance</a><a href="contact.html">Contact</a></nav>
+  <small>© 2021–2026 MYLL Production · Abidjan</small>
 </footer>
-<script src="assets/sons.js"></script>
-<script src="assets/site.js"></script>
-<script src="assets/music.js"></script>
-<script src="assets/piano.js"></script>
-<script src="assets/stage.js"></script>
-<script src="assets/depth.js"></script>
-<script src="assets/scene.js"></script>
-<script src="assets/parcours.js"></script>
-<script src="assets/trajet.js"></script>
-<script src="assets/methode.js"></script>
-
+</main>
+<script>window.MYLL_ENTRE = true;</script>
+<script src="assets/corde-son.js"></script>
+<script src="assets/corde.js"></script>
+<script src="assets/commun.js"></script>
+<script src="assets/relief.js"></script>
+<script type="module" src="assets/logo3d.js"></script>
 </body>
 </html>

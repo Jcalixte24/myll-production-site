@@ -3,155 +3,126 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MYLL Production — Production phonographique à Abidjan</title>
-<meta name="description" content="MYLL Production, société ivoirienne de production phonographique fondée en 2021 : musiques de films, identités sonores, accompagnement d’artistes.">
-<meta name="theme-color" content="#0b0907">
-<meta property="og:title" content="MYLL Production — Production phonographique à Abidjan">
-<meta property="og:description" content="MYLL Production, société ivoirienne de production phonographique fondée en 2021 : musiques de films, identités sonores, accompagnement d’artistes.">
+<title>MYLL Production — Music to stand out</title>
+<meta name="description" content="MYLL Production, maison de production audio à Abidjan : musique à l’image, identités sonores, publicités, mixage et projets culturels.">
+<meta property="og:title" content="MYLL Production — Music to stand out">
 <meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
+<meta name="theme-color" content="#fcfbfc">
 <link rel="icon" href="logos/myll-production.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/corde.css">
+<link rel="stylesheet" href="assets/relief.css">
+<link rel="stylesheet" href="assets/pages.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
 </head>
 <body>
-<div id="glow" aria-hidden="true"></div>
-<a class="skip" href="#main">Aller au contenu</a>
-<header id="nav">
-  <div class="wrap nav-in">
-    <a class="logo" href="index.html" aria-label="MYLL Production, accueil"><img src="logos/myll-production-blanc.png" alt="MYLL Production" width="64" height="46"></a>
-    <div class="nav-r"><button class="son-btn" id="son" type="button" aria-pressed="false" aria-label="Activer l’ambiance sonore"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="t">Ambiance</span></button></div>
-    <nav aria-label="Navigation principale">
-      <ul id="links"><li><a href="index.html" aria-current="page">Accueil</a></li><li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li><li><a class="cta" href="contact.html">Contact</a></li></ul>
-    </nav>
-    <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span><span></span><span></span></button>
-  </div>
+<a class="skip" href="#image">Aller au contenu</a>
+
+<header class="tete">
+  <a class="marque" href="#accueil" aria-label="MYLL Production, haut de page"><img src="logos/myll-production.png" alt="MYLL Production" width="70" height="50"></a>
+  <nav aria-label="Étapes de la page"><span id="ou"></span><ol id="points">
+    <li><a href="#image" data-nom="Image"></a></li><li><a href="#identite" data-nom="Identité"></a></li><li><a href="#publicite" data-nom="Publicité"></a></li><li><a href="#projets" data-nom="Projets"></a></li><li><a href="#production" data-nom="Production"></a></li><li><a href="#ambe" data-nom="Ambé Kélé"></a></li><li><a href="#contact" data-nom="Contact"></a></li>
+  </ol></nav>
 </header>
-<main id="main">
-<section class="stage" id="stage"><div class="stage-pin">
-  <canvas class="wave" id="wave" aria-hidden="true"></canvas>
-  <div class="word" id="word" aria-hidden="true"></div>
-  <div class="rim" aria-hidden="true"></div>
-  <img class="man" src="img/illman-cutout.png" alt="Illman Touré, compositeur, un tambour sous le bras" width="900" height="713" fetchpriority="high">
-  <div class="num-ch" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-  <div class="chap on" data-i="0"><h1>Le son qui <em>porte</em> votre image.</h1><p>MYLL Production, production phonographique à Abidjan : identités sonores, bandes originales, production musicale.</p><div class="btns"><a class="btn plein" href="services.html">Nos services</a><a class="btn" href="projets.html">Nos projets</a></div></div>
-  <div class="chap" data-i="1"><h2>Le <em>cinéma</em></h2><p>Bandes originales, mixage final et sound design, du court au long métrage.</p><div class="btns"><a class="btn plein" href="services.html#cinema">Découvrir</a></div></div>
-  <div class="chap" data-i="2"><h2>Les <em>marques</em></h2><p>Identités sonores, jingles et musiques de marque qui se reconnaissent.</p><div class="btns"><a class="btn plein" href="services.html#entreprises">Découvrir</a></div></div>
-  <div class="chap" data-i="3"><h2>Les <em>artistes</em></h2><p>Production, arrangement et accompagnement de la création à l’album.</p><div class="btns"><a class="btn plein" href="services.html#artistes">Découvrir</a></div></div>
-  <div class="hint" aria-hidden="true"><span>Fais défiler</span><i></i></div>
-  <div class="strip" aria-hidden="true"></div>
-</div></section>
 
-<div class="marquee" aria-hidden="true"><div>
-  <span>Bandes originales</span><span>Identités sonores</span><span>Jingles</span><span>Mixage</span><span>Production musicale</span><span>Sound design</span>
-  <span>Bandes originales</span><span>Identités sonores</span><span>Jingles</span><span>Mixage</span><span>Production musicale</span><span>Sound design</span>
-</div></div>
+<main>
+<section class="s accueil" id="accueil">
+  <div class="scene3d" id="scene3d"><img src="logos/myll-production.png" alt="MYLL Production"></div>
+  <h1 class="titre" id="titre" aria-label="Music to stand out"></h1>
+  <canvas class="corde" id="c-accueil" aria-hidden="true"></canvas>
+  <ul class="perles" id="perles">
+    <li><a href="#image">Image</a></li><li><a href="#identite">Identité</a></li><li><a href="#publicite">Publicité</a></li><li><a href="#production">Production</a></li><li><a href="#ambe">Ambé Kélé</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+  <p class="aide" id="aide">Pincez la corde : les mots et le menu suivent.</p>
+  <div class="actions"><button type="button" class="b" id="menu-b">Menu</button><button type="button" class="b plein" id="pres-b">▶ La présentation</button></div>
+  <div class="intro" id="intro"><video id="intro-v" src="video/logo.mp4" muted playsinline preload="auto" aria-label="Animation du logo MYLL Production"></video><button type="button" class="b" id="intro-passer">Passer</button></div>
+</section>
 
-<section class="sec"><div class="wrap">
-  <div class="cue rv">Ce que nous faisons</div>
-  <h2 class="rv d1">Trois métiers, <em>une signature.</em></h2>
-  <div class="imgcards">
-    <a class="icard rv" href="services.html#cinema"><img src="img/ed1-projection.jpg" alt="Projection d’un court métrage lors du ciné-concert BOMLAAH" width="1500" height="1000" loading="lazy"><div><span class="num">01</span><h3>Cinéma</h3><p>Bandes originales, mixage final, sound design.</p><span class="go">Découvrir →</span></div></a>
-    <a class="icard rv d1" href="services.html#entreprises"><img src="img/illus-projecteur.jpg" alt="Illustration : un projecteur et des ondes sonores" width="1024" height="576" loading="lazy"><div><span class="num">02</span><h3>Entreprises</h3><p>Identités sonores, jingles, musiques de marque.</p><span class="go">Découvrir →</span></div></a>
-    <a class="icard rv d2" href="services.html#artistes"><img src="img/ed1-percussions.jpg" alt="Musiciens sur la scène de BOMLAAH" width="1500" height="1000" loading="lazy"><div><span class="num">03</span><h3>Artistes</h3><p>Production, arrangement, accompagnement.</p><span class="go">Découvrir →</span></div></a>
-  </div>
-</div></section>
+<div class="bande accueil-bande" aria-hidden="true"><div><span>Musique à l’image</span><i></i><span>Identité sonore</span><i></i><span>Publicité</span><i></i><span>Production</span><i></i><span>Culture</span><i></i><span>Musique à l’image</span><i></i><span>Identité sonore</span><i></i><span>Publicité</span><i></i><span>Production</span><i></i><span>Culture</span><i></i></div></div>
+<section class="s image" id="image" data-nom="Image">
+  <canvas class="paysage" id="paysage" aria-hidden="true"></canvas>
+  <h2>Même image. Trois musiques.</h2>
+  <p class="humeur" id="humeur" aria-live="polite">Tendresse</p>
+  <canvas class="corde" id="c-image" aria-hidden="true"></canvas>
+  <div class="choix" role="group" aria-label="Choisir la musique"><button type="button" aria-pressed="true">Tendresse</button><button type="button" aria-pressed="false">Suspense</button><button type="button" aria-pressed="false">Fête</button></div>
+  <p class="legende">Tirez la corde : la musique change, la scène change avec elle.</p>
+</section>
 
-<section class="piano-sec" id="piano"><div class="wrap">
-  <div class="piano-top">
-    <div>
-      <div class="cue rv">Studio · à vous de jouer</div>
-      <h2 class="rv d1">Le piano, <em>au bout des doigts.</em></h2>
-      <p class="lead rv d2">Touchez les touches, ou jouez au clavier de votre ordinateur. Chaque note est générée dans votre navigateur.</p>
-    </div>
-    <div class="piano-btns rv d2">
-      <button class="btn plein" id="piano-demo" type="button" aria-pressed="false">▶ Écouter un morceau</button>
-    </div>
-  </div>
-  <div class="piano-scene rv d1" id="piano-scene">
-    <canvas id="notes" aria-hidden="true"></canvas>
-    <div class="keys" id="keys" role="group" aria-label="Clavier de piano, deux octaves"></div>
-  </div>
-  <div class="mixer" id="mixer" role="group" aria-label="Table de mixage du morceau">
-    <label><span>Piano</span><input type="range" min="0" max="100" value="100" data-bus="piano" aria-label="Volume du piano"></label>
-    <label><span>Basse</span><input type="range" min="0" max="100" value="70" data-bus="bass" aria-label="Volume de la basse"></label>
-    <label><span>Nappe</span><input type="range" min="0" max="100" value="55" data-bus="pad" aria-label="Volume de la nappe"></label>
-  </div>
-  <p class="piano-hint" style="margin-top:1.4rem">Clavier : A W S E D F T G Y H U J K O L P M · Le son ne démarre qu’après votre premier geste.</p>
-</div></section>
-<section class="sec"><div class="wrap">
-  <div class="stats rv">
-    <div><b>2021</b><span>fondation de MYLL Production</span></div>
-    <div><b>30+</b><span>productions à l’actif d’Illman Touré</span></div>
-    <div><b>13</b><span>musiciens en live à BOMLAAH</span></div>
-    <div><b>180</b><span>spectateurs au ciné-concert</span></div>
-  </div>
-</div></section>
+<section class="s identite" id="identite" data-nom="Identité">
+  <h2>Dessinez votre son.</h2>
+  <canvas id="dessin" aria-label="Zone de dessin : tracez une ligne pour composer une mélodie"></canvas>
+  <p class="legende" id="id-txt">Tracez une ligne de gauche à droite : elle devient une mélodie.</p>
+  <div class="actions"><button type="button" class="b" id="id-rejoue" disabled>Réécouter</button><button type="button" class="b" id="id-efface" disabled>Effacer</button><button type="button" class="b plein" id="id-envoi" disabled>Envoyer à Myll</button></div>
+</section>
 
-<section class="sec alt"><div class="wrap split">
-  <figure class="portrait rv">
-    <img src="img/illman-toure.jpg" alt="Illman Touré dans son studio, un tambour sous le bras" width="1000" height="793" loading="lazy">
-    <figcaption><b>Illman Touré</b><span>Fondateur · compositeur · alias Sir Heal</span></figcaption>
-  </figure>
-  <div>
-    <div class="cue rv">Derrière MYLL</div>
-    <h2 class="rv d1">Un compositeur, <em>un studio.</em></h2>
-    <p class="lead rv d2">Compositeur et sound designer basé à Abidjan, Illman Touré fusionne héritage africain et technologies immersives. Pour lui, le son est un acteur narratif.</p>
-    <div class="chips rv d2"><span><b>2026</b> Festival Music &amp; Cinéma de Marseille</span><span><b>2025</b> Résidence à Dakar</span><span><b>2024</b> Certification BOOST by SIMA</span></div>
-    <div class="btns rv d3"><a class="btn plein" href="qui-sommes-nous.html">Qui sommes-nous ?</a><a class="btn" href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal ↗</a></div>
-  </div>
-</div></section>
+<section class="s publicite" id="publicite" data-nom="Publicité">
+  <canvas class="corde" id="c-pub" aria-hidden="true"></canvas>
+  <ul class="fil" id="fil" aria-label="Formats : touchez-en un pour l’écouter"></ul>
+  <h2>Publicités et films institutionnels</h2>
+  <p class="legende">Glissez la corde, touchez une affiche pour l’écouter.</p>
+</section>
 
-<section class="band"><img src="img/ed1-salle.jpg" alt="" width="1500" height="1000" loading="lazy"><div class="wrap"><div class="cue rv">À la une</div><h2 class="rv d1">BOMLAAH, première édition : <em>180 spectateurs, 13 musiciens.</em></h2><div class="btns rv d2"><a class="btn plein" href="projets.html#bomlaah">Découvrir le projet</a></div></div></section>
+<section class="s projets" id="projets" data-nom="Projets">
+  <h2>Projets réalisés</h2>
+  <div class="manege" id="manege"><div class="anneau" id="anneau" aria-live="polite"></div></div>
+  <div class="frise" id="frise" role="group" aria-label="Choisir un projet"></div>
+  <p class="legende"><a href="projets.html">Voir tous les projets →</a></p>
+</section>
 
-<section class="sec"><div class="wrap">
-  <div class="cue rv">Sélection de réalisations</div>
-  <h2 class="rv d1">Du court métrage <em>à la marque.</em></h2>
-  <div class="refs">
-    <article class="ref rv"><span class="y">Abidjan · 2026</span><h3>Eeeh Papa</h3><p>Long métrage de Christ Vital. Compositeur de la bande originale et mixage final.</p></article>
-    <article class="ref rv d1"><span class="y">Abidjan · 2026</span><h3>Corlay, 60 ans</h3><p>Film institutionnel. Composition de la bande originale.</p></article>
-    <article class="ref rv d2"><span class="y">Abidjan · 2026</span><h3>SNKA, Salon National du Karité</h3><p>Branding sonore.</p></article>
+<div class="bande accueil-bande" aria-hidden="true"><div><span>GNA Assurances</span><i></i><span>Vinci Group</span><i></i><span>THOG Agency</span><i></i><span>BBL Energy Drink</span><i></i><span>MDA Thérapie</span><i></i><span>SNKA</span><i></i><span>BRVM</span><i></i><span>Corlay</span><i></i><span>GNA Assurances</span><i></i><span>Vinci Group</span><i></i><span>THOG Agency</span><i></i><span>BBL Energy Drink</span><i></i><span>MDA Thérapie</span><i></i><span>SNKA</span><i></i><span>BRVM</span><i></i><span>Corlay</span><i></i></div></div>
+<section class="s production" id="production" data-nom="Production">
+  <h2>Mixez vous-même.</h2>
+  <div class="mix" id="mix"></div>
+  <div class="actions"><button type="button" class="b plein" id="mix-b" aria-pressed="false">▶ Lancer la boucle</button></div>
+  <p class="legende">Déplacez une perle : le volume de l’instrument monte ou baisse.<br>Prise de son, montage, mixage, livraison : toute la chaîne audio.</p>
+</section>
+
+<section class="s ambe" id="ambe" data-nom="Ambé Kélé">
+  <div class="maison">
+    <svg viewBox="0 0 600 420" aria-hidden="true"><path d="M40 330L300 62L560 330M20 215L250 40M350 40L580 215M10 345H590M150 210V410M450 210V410" fill="none" stroke="#935623" stroke-width="30" stroke-linecap="round"/><circle cx="62" cy="120" r="17" fill="#3a0903"/><circle cx="538" cy="120" r="17" fill="#3a0903"/></svg>
+    <h2><span>Ambé</span><span>Kélé</span></h2>
+    <p>Nous sommes un.</p>
+    <button type="button" class="b plein" id="entrer">Entrer dans la maison</button>
   </div>
-  <div class="btns"><a class="btn" href="services.html">Toutes nos références</a></div>
-</div></section>
-<a class="suite" href="qui-sommes-nous.html">
-  <span class="suite-cadre"><img src="img/ed1-salle.jpg" alt="" width="1500" height="1000" loading="lazy"></span>
-  <span class="suite-mot" aria-hidden="true"><span style="--k:0">M</span><span style="--k:1">a</span><span style="--k:2">i</span><span style="--k:3">s</span><span style="--k:4">o</span><span style="--k:5">n</span></span>
-  <span class="suite-txt"><small>Piste suivante · 02 / 07</small><b>Qui sommes-nous ? <em>→</em></b></span>
-</a>
-</main>
-<ol class="rail" aria-label="Parcours du site"><li><a href="index.html" aria-current="page"><span>Accueil</span><i></i></a></li><li><a href="qui-sommes-nous.html"><span>Qui sommes-nous ?</span><i></i></a></li><li><a href="services.html"><span>Nos services</span><i></i></a></li><li><a href="projets.html"><span>Nos projets</span><i></i></a></li><li><a href="banque-de-sons.html"><span>Banque de sons</span><i></i></a></li><li><a href="ils-nous-ont-fait-confiance.html"><span>Ils nous font confiance</span><i></i></a></li><li><a href="contact.html"><span>Contact</span><i></i></a></li></ol>
-<footer>
-  <div class="wrap">
-    <div class="foot-g">
-      <div>
-        <img src="logos/myll-production-blanc.png" alt="MYLL Production" width="78" height="56" loading="lazy">
-        <p>Production phonographique ivoirienne. Identités sonores, musiques de films et accompagnement d’artistes.</p>
-      </div>
-      <ul aria-label="Sites partenaires">
-        <li><a href="https://bomlaah.com" target="_blank" rel="noopener">bomlaah.com ↗</a></li>
-        <li><a href="https://sir-heal.lovable.app/" target="_blank" rel="noopener">Sir Heal, site d’Illman Touré ↗</a></li>
-      </ul>
-      <ul aria-label="Pages">
-        <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li><li><a href="services.html">Nos services</a></li><li><a href="projets.html">Nos projets</a></li><li><a href="banque-de-sons.html">Banque de sons</a></li><li><a href="ils-nous-ont-fait-confiance.html">Ils nous font confiance</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div class="copy"><span>© 2021–2026 MYLL Production · Abidjan, Côte d’Ivoire</span><span>Tous droits réservés</span></div>
+  <div class="interieur" id="interieur">
+    <img src="img/ambe-kele.jpg" alt="Visuel d’ambiance Ambé Kélé : des musiciens et une équipe de tournage traversent une maison" width="1920" height="872" loading="lazy">
+    <button type="button" class="inst" style="left:11%;top:47%" data-note="djembe">Djembé</button>
+    <button type="button" class="inst" style="left:29%;top:68%" data-note="kora">Kora</button>
+    <button type="button" class="inst" style="left:70%;top:14%" data-note="prise">Prise de son</button>
+    <p>Touchez un instrument.</p>
   </div>
+</section>
+
+<section class="s extra" id="affiches" data-nom="Affiches"><div class="large"><h2>Les affiches</h2><div class="mur"><figure><img src="img/affiche-kids-see-ghosts.jpg" alt="Affiche du court métrage Kids See Ghosts" loading="lazy"><figcaption>Kids See Ghosts · ciné-concert BOMLAAH</figcaption></figure><figure><img src="img/affiche-esca.jpg" alt="Affiche de la masterclass à l’ESCA Ciné" loading="lazy"><figcaption>Masterclass · ESCA Ciné</figcaption></figure><figure><img src="img/affiche-point-de-non-retour.jpg" alt="Affiche du court métrage Point de non retour" loading="lazy"><figcaption>Point de non retour · ciné-concert BOMLAAH</figcaption></figure></div></div></section>
+<section class="s extra" id="culture" data-nom="Culture"><div class="large"><div class="duo"><div><p class="etiquette">Nouveau volet · 2027</p><h2>La maison des projets culturels et de la formation.</h2><p>À partir de 2027, MYLL Production ouvre un volet consacré aux projets culturels et à la formation.</p><a class="b plein" href="services.html#culture">Découvrir</a></div><img class="cliche" src="img/bomlaah-masterclass.jpg" alt="Masterclass BOMLAAH 2026" loading="lazy"></div></div></section>
+<section class="s extra" id="confiance" data-nom="Confiance"><div class="large"><h2>Ils nous ont fait confiance</h2><p class="centre">Les partenaires qui ont soutenu BOMLAAH.</p><ul class="logos"><li><img src="logos/ministere-culture-francophonie.png" alt="Ministère de la Culture et de la Francophonie" loading="lazy"></li><li><img src="logos/yelams-couleur.png" alt="YELAM’S Créative" loading="lazy"></li><li><img src="logos/cote-d-ivoire-cinema.png" alt="Côte d’Ivoire Cinéma" loading="lazy"></li><li><img src="logos/majestic-cinema.png" alt="Majestic Cinéma" loading="lazy"></li><li><img src="logos/booya-studios.png" alt="Booya Studios" loading="lazy"></li><li><img src="logos/yeshu-agency.png" alt="Yeshu Agency" loading="lazy"></li><li><img src="logos/matoo.png" alt="Matoo" loading="lazy"></li><li><img src="logos/efees.png" alt="Agence EFFEES" loading="lazy"></li><li><img src="logos/insaac.png" alt="INSAAC" loading="lazy"></li><li><img src="logos/baab.png" alt="BAAB" loading="lazy"></li><li><img src="logos/ldf-groupe.png" alt="LDF Groupe, Librairie de France" loading="lazy"></li></ul><p class="centre"><a class="b" href="ils-nous-ont-fait-confiance.html">Voir toutes nos collaborations →</a></p></div></section>
+<section class="s contact" id="contact" data-nom="Contact">
+  <h2>Parlez, la corde vous écoute.</h2>
+  <canvas class="corde" id="c-contact" aria-hidden="true"></canvas>
+  <div class="actions"><button type="button" class="b plein" id="micro">● Maintenez pour parler</button><a class="b" href="contact.html">Plutôt écrire</a></div>
+  <p class="legende" id="voix-txt">Votre message reste sur votre appareil tant que vous ne l’envoyez pas.</p>
+  <div class="actions" id="voix-suite" hidden><audio id="voix-audio" controls></audio><button type="button" class="b plein" id="voix-envoi">Envoyer à Myll</button></div>
+</section>
+
+<footer class="fin">
+  <div class="scene3d fin3d" id="scene3d-fin"><img src="logos/myll-production.png" alt="MYLL Production" loading="lazy"></div>
+  <p class="slogan">Music to stand out</p>
+  <p>Le son qui porte votre image.</p>
+  <nav aria-label="Pages du site"><a href="qui-sommes-nous.html">Qui sommes-nous ?</a><a href="services.html">Nos services</a><a href="services.html#culture">Culture &amp; formation (2027)</a><a href="projets.html">Nos projets</a><a href="banque-de-sons.html">Banque de sons</a><a href="ils-nous-ont-fait-confiance.html">Ils nous ont fait confiance</a><a href="contact.html">Contact</a></nav>
+  <small>© 2021–2026 MYLL Production · Abidjan</small>
 </footer>
-<script src="assets/sons.js"></script>
-<script src="assets/site.js"></script>
-<script src="assets/music.js"></script>
-<script src="assets/piano.js"></script>
-<script src="assets/stage.js"></script>
-<script src="assets/depth.js"></script>
-<script src="assets/scene.js"></script>
-<script src="assets/parcours.js"></script>
-<script src="assets/trajet.js"></script>
-<script src="assets/methode.js"></script>
+</main>
 
+<dialog id="pres"><button type="button" class="b" id="pres-x">Fermer</button><video id="pres-v" controls playsinline preload="none" poster="img/presentation.jpg" src="video/presentation.mp4"></video></dialog>
+
+<script src="assets/corde-son.js"></script>
+<script src="assets/corde.js"></script>
+<script src="assets/corde-scenes.js"></script>
+<script src="assets/corde-suite.js"></script>
+<script src="assets/commun.js"></script>
+<script src="assets/relief.js"></script>
+<script type="module" src="assets/logo3d.js"></script>
 </body>
 </html>
