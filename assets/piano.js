@@ -133,6 +133,8 @@
   }
   function jouer(n) { note(n); lumiere(n); }
 
+  window.MYLL_PIANO = { jouer: jouer };
+
   /* souris / doigt (avec glissando) */
   var down = false, last = null;
   function cible(e) { var t = document.elementFromPoint(e.clientX, e.clientY); return t && t.closest ? t.closest('.key') : null; }

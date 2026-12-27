@@ -13,11 +13,11 @@
 <link rel="icon" href="logos/myll-production.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<div id="playhead" aria-hidden="true"></div><div id="glow" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
 <a class="skip" href="#main">Aller au contenu</a>
 <header id="nav">
   <div class="wrap nav-in">
@@ -30,7 +30,14 @@
   </div>
 </header>
 <main id="main">
-<section class="phead img"><img src="img/illus-piano.jpg" alt="" width="1500" height="1000" fetchpriority="high"><canvas class="wave" aria-hidden="true"></canvas><div class="wrap"><div class="cue rv">Qui sommes-nous ?</div><h1 class="rv d1">Une maison de <em>production</em> sonore.</h1><p class="lead rv d2">Fondée en 2021 à Abidjan, MYLL Production est une entreprise de production phonographique ivoirienne.</p></div></section>
+<section class="scene"><img class="bg" src="img/ed1-salle.jpg" alt="" width="1500" height="1000" fetchpriority="high"><div class="mot" aria-hidden="true"><span style="--k:0">M</span><span style="--k:1">a</span><span style="--k:2">i</span><span style="--k:3">s</span><span style="--k:4">o</span><span style="--k:5">n</span></div><img class="fg" src="img/fg-ed1-salle.webp" alt="" width="1500" height="1000"><div class="voile"></div>
+<div class="wrap">
+  <div class="cue rv">Qui sommes-nous ?</div>
+  <h1 class="rv d1">Une maison de <em>production</em> sonore.</h1>
+  <p class="lead rv d2">Fondée en 2021 à Abidjan, MYLL Production est une entreprise de production phonographique ivoirienne.</p>
+</div>
+<div class="touches" aria-hidden="true"></div>
+</section>
 
 <section class="sec" style="padding-top:1rem"><div class="wrap split">
   <div>
@@ -39,7 +46,11 @@
     <p class="rv d1">En 2026, la maison a produit BOMLAAH, un événement qui réunit musique et image : masterclass le jour, ciné-concert le soir.</p>
     <div class="btns rv d2"><a class="btn plein" href="projets.html">Nos projets</a><a class="btn" href="contact.html">Nous contacter</a></div>
   </div>
-  <figure class="media  rv"><img src="img/ed1-cuivres2.jpg" alt="Les cuivres de l’orchestre sur la scène de BOMLAAH" width="1500" height="1000" loading="lazy"><figcaption>BOMLAAH, première édition · Abidjan, 2026</figcaption></figure>
+  <div class="collage rv">
+    <img class="c1" data-speed="-0.04" src="img/ed1-cuivres2.jpg" alt="Les cuivres de l’orchestre sur la scène de BOMLAAH" width="1500" height="1000" loading="lazy">
+    <img class="c2" data-speed="0.14" src="img/bomlaah-public.jpg" alt="Le public de BOMLAAH" width="1500" height="1000" loading="lazy">
+    <svg class="badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cercle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#cercle">MYLL PRODUCTION · ABIDJAN · DEPUIS 2021 · </textPath></text><circle cx="60" cy="60" r="6"/></svg>
+  </div>
 </div></section>
 
 <section class="sec alt"><div class="wrap split">
@@ -56,34 +67,75 @@
   </div>
 </div></section>
 
-<section class="sec"><div class="wrap split">
-  <div>
-    <div class="cue rv">Parcours</div>
-    <h2 class="rv d1">Une trajectoire <em>qui s’accélère.</em></h2>
-    <ul class="timeline rv d2">
-      <li><time>Novembre–décembre 2026 · Abidjan</time><h3>BOMLAAH, puis masterclass à l’ESCA</h3><p>Première édition du ciné-concert au YELAM’S, puis masterclass musique de film et sound design à l’ESCA, le 2 décembre.</p></li>
-      <li><time>Avril 2026 · Marseille</time><h3>Festival Music &amp; Cinéma de Marseille</h3><p>Délégation Création Africa de l’Institut français (20 compositeurs africains), programme « Lab on Mars », table ronde « Composer pour l’image en Afrique ».</p></li>
-      <li><time>Mars 2026 · Abidjan</time><h3>Avant-première d’<em>Allah n’est pas obligé</em></h3><p>Long métrage de Zaven Najjar, distribué par Pathé dans 8 pays africains.</p></li>
-      <li><time>Novembre 2025 · Dakar</time><h3>Résidence artistique</h3><p>KIM’ART SOUND × AFRIC’ART PROGRESS, avec l’Institut français de Paris.</p></li>
-      <li><time>Décembre 2024 · Abidjan</time><h3>Certification BOOST by SIMA × CNM Paris</h3><p>Parcours 360 des métiers des industries de la musique.</p></li>
-      <li><time>2021</time><h3>Naissance de MYLL Production</h3><p>Une maison de production phonographique ivoirienne.</p></li>
-    </ul>
-  </div>
-  <div style="display:grid;gap:1rem">
-    <figure class="media tall rv d1"><img src="img/affiche-esca.jpg" alt="Affiche de la masterclass Musique de film et sound design, ESCA Ciné, 2 décembre 2026" width="720" height="900" loading="lazy"><figcaption>Masterclass à l’ESCA Ciné · 2 décembre 2026</figcaption></figure>
-  </div>
+<section class="parcours" id="parcours" style="--n:7"><div class="parcours-pin">
+  <div class="parcours-tete wrap"><div><div class="cue">Parcours</div><h2>Une trajectoire <em>qui s’accélère.</em></h2></div><a class="passer" href="#apres-parcours">Passer ↓</a></div>
+  <ol class="piste">
+      <li class="etape">
+        <span class="ville" aria-hidden="true">Abidjan</span>
+        <div class="etape-in">
+          <div class="etape-txt"><time>Le début 2021 · Abidjan</time><h3>Naissance de MYLL Production</h3><p>Une maison de production phonographique ivoirienne.</p></div>
+          <div class="disque" aria-hidden="true"><i></i><b>2021<small>Abidjan</small></b></div>
+        </div>
+      </li>
+      <li class="etape">
+        <span class="ville" aria-hidden="true">Abidjan</span>
+        <div class="etape-in">
+          <div class="etape-txt"><time>Décembre 2024 · Abidjan</time><h3>Certification BOOST by SIMA × CNM Paris</h3><p>Parcours 360 des métiers des industries de la musique.</p></div>
+          <div class="disque" aria-hidden="true"><i></i><b>2024<small>Abidjan</small></b></div>
+        </div>
+      </li>
+      <li class="etape">
+        <span class="ville" aria-hidden="true">Dakar</span>
+        <div class="etape-in">
+          <div class="etape-txt"><time>Novembre 2025 · Dakar</time><h3>Résidence artistique</h3><p>KIM’ART SOUND × AFRIC’ART PROGRESS, avec l’Institut français de Paris.</p></div>
+          <div class="disque" aria-hidden="true"><i></i><b>2025<small>Dakar</small></b></div>
+        </div>
+      </li>
+      <li class="etape">
+        <span class="ville" aria-hidden="true">Abidjan</span>
+        <div class="etape-in">
+          <div class="etape-txt"><time>Mars 2026 · Abidjan</time><h3>Avant-première d’<em>Allah n’est pas obligé</em></h3><p>Long métrage de Zaven Najjar, distribué par Pathé dans 8 pays africains.</p></div>
+          <div class="disque" aria-hidden="true"><i></i><b>2026<small>Abidjan</small></b></div>
+        </div>
+      </li>
+      <li class="etape">
+        <span class="ville" aria-hidden="true">Marseille</span>
+        <div class="etape-in">
+          <div class="etape-txt"><time>Avril 2026 · Marseille</time><h3>Festival Music &amp; Cinéma de Marseille</h3><p>Délégation Création Africa de l’Institut français (20 compositeurs africains), programme « Lab on Mars », table ronde « Composer pour l’image en Afrique ».</p></div>
+          <div class="disque" aria-hidden="true"><i></i><b>2026<small>Marseille</small></b></div>
+        </div>
+      </li>
+      <li class="etape">
+        <span class="ville" aria-hidden="true">Abidjan</span>
+        <div class="etape-in">
+          <div class="etape-txt"><time>Novembre 2026 · Abidjan</time><h3>BOMLAAH, au YELAM’S</h3><p>La première édition : masterclass le jour, ciné-concert le soir.</p></div>
+          <figure class="pochette"><img src="img/bomlaah-saluts.jpg" alt="Les saluts à la fin du ciné-concert BOMLAAH" loading="lazy"></figure>
+        </div>
+      </li>
+      <li class="etape">
+        <span class="ville" aria-hidden="true">Abidjan</span>
+        <div class="etape-in">
+          <div class="etape-txt"><time>Décembre 2026 · Abidjan</time><h3>Masterclass à l’ESCA Ciné</h3><p>Musique de film et sound design, le 2 décembre.</p></div>
+          <figure class="pochette"><img src="img/affiche-esca.jpg" alt="Affiche de la masterclass Musique de film et sound design à l’ESCA Ciné" loading="lazy"></figure>
+        </div>
+      </li>
+  </ol>
+  <div class="portee wrap" role="group" aria-label="Aller à une étape"><button type="button" style="--h:18px" aria-label="Le début 2021, Abidjan"><i></i><span>Le début 2021</span></button><button type="button" style="--h:6px" aria-label="Décembre 2024, Abidjan"><i></i><span>Déc. 2024</span></button><button type="button" style="--h:24px" aria-label="Novembre 2025, Dakar"><i></i><span>Nov. 2025</span></button><button type="button" style="--h:10px" aria-label="Mars 2026, Abidjan"><i></i><span>Mars 2026</span></button><button type="button" style="--h:0px" aria-label="Avril 2026, Marseille"><i></i><span>Avril 2026</span></button><button type="button" style="--h:14px" aria-label="Novembre 2026, Abidjan"><i></i><span>Nov. 2026</span></button><button type="button" style="--h:4px" aria-label="Décembre 2026, Abidjan"><i></i><span>Déc. 2026</span></button></div>
 </div></section>
+<div id="apres-parcours"></div>
 
 <section class="sec alt"><div class="wrap">
   <div class="cue rv">Formations</div>
   <h2 class="rv d1">Se former, <em>sans cesse.</em></h2>
   <div class="chips rv d2"><span><b>2024</b> BOOST by SIMA · CNM Paris</span><span><b>2022</b> Wwise 101 · Audiokinetic</span><span><b>2022</b> Songwriting · Berklee</span><span><b>2022</b> Music and social action · Yale</span></div>
 </div></section>
-<section class="sec"><div class="wrap"><div class="bande rv">
-  <h2>Un projet en tête ?<br>Parlons-en.</h2>
-  <a class="btn" href="contact.html">Nous contacter</a>
-</div></div></section>
+<a class="suite" href="services.html">
+  <span class="suite-cadre"><img src="img/ed1-expert.jpg" alt="" width="1500" height="1000" loading="lazy"></span>
+  <span class="suite-mot" aria-hidden="true"><span style="--k:0">S</span><span style="--k:1">e</span><span style="--k:2">r</span><span style="--k:3">v</span><span style="--k:4">i</span><span style="--k:5">c</span><span style="--k:6">e</span><span style="--k:7">s</span></span>
+  <span class="suite-txt"><small>Piste suivante · 03 / 07</small><b>Nos services <em>→</em></b></span>
+</a>
 </main>
+<ol class="rail" aria-label="Parcours du site"><li><a href="index.html"><span>Accueil</span><i></i></a></li><li><a href="qui-sommes-nous.html" aria-current="page"><span>Qui sommes-nous ?</span><i></i></a></li><li><a href="services.html"><span>Nos services</span><i></i></a></li><li><a href="projets.html"><span>Nos projets</span><i></i></a></li><li><a href="banque-de-sons.html"><span>Banque de sons</span><i></i></a></li><li><a href="ils-nous-ont-fait-confiance.html"><span>Ils nous font confiance</span><i></i></a></li><li><a href="contact.html"><span>Contact</span><i></i></a></li></ol>
 <footer>
   <div class="wrap">
     <div class="foot-g">
@@ -107,6 +159,12 @@
 <script src="assets/site.js"></script>
 <script src="assets/music.js"></script>
 <script src="assets/piano.js"></script>
+<script src="assets/stage.js"></script>
+<script src="assets/depth.js"></script>
+<script src="assets/scene.js"></script>
+<script src="assets/parcours.js"></script>
+<script src="assets/trajet.js"></script>
+<script src="assets/methode.js"></script>
 
 </body>
 </html>

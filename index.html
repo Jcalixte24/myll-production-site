@@ -13,11 +13,11 @@
 <link rel="icon" href="logos/myll-production.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<div id="playhead" aria-hidden="true"></div><div id="glow" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
 <a class="skip" href="#main">Aller au contenu</a>
 <header id="nav">
   <div class="wrap nav-in">
@@ -30,19 +30,19 @@
   </div>
 </header>
 <main id="main">
-<section class="hero">
+<section class="stage" id="stage"><div class="stage-pin">
   <canvas class="wave" id="wave" aria-hidden="true"></canvas>
-  <div class="fond" aria-hidden="true"><img src="img/bomlaah-scene.jpg" alt="" width="1500" height="1000" fetchpriority="high"></div>
-  <div class="wrap hero-g">
-    <div>
-      <div class="cue rv">Production phonographique · Abidjan</div>
-      <h1 class="rv d1 titre-g"><span>Le son qui</span><span><em>porte</em> votre</span><span>image.</span></h1>
-      <p class="lead rv d2">MYLL Production conçoit et produit l’univers sonore des entreprises, des films et des artistes : identités sonores, bandes originales, production musicale.</p>
-      <div class="btns rv d3"><a class="btn plein" href="services.html">Nos services</a><a class="btn" href="projets.html">Voir nos projets</a></div>
-    </div>
-    <div class="vinyl rv d2" id="vinyl" aria-hidden="true"><div class="lab"><img src="logos/myll-production.png" alt="" width="120" height="86"></div></div>
-  </div>
-</section>
+  <div class="word" id="word" aria-hidden="true"></div>
+  <div class="rim" aria-hidden="true"></div>
+  <img class="man" src="img/illman-cutout.png" alt="Illman Touré, compositeur, un tambour sous le bras" width="900" height="713" fetchpriority="high">
+  <div class="num-ch" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="chap on" data-i="0"><h1>Le son qui <em>porte</em> votre image.</h1><p>MYLL Production, production phonographique à Abidjan : identités sonores, bandes originales, production musicale.</p><div class="btns"><a class="btn plein" href="services.html">Nos services</a><a class="btn" href="projets.html">Nos projets</a></div></div>
+  <div class="chap" data-i="1"><h2>Le <em>cinéma</em></h2><p>Bandes originales, mixage final et sound design, du court au long métrage.</p><div class="btns"><a class="btn plein" href="services.html#cinema">Découvrir</a></div></div>
+  <div class="chap" data-i="2"><h2>Les <em>marques</em></h2><p>Identités sonores, jingles et musiques de marque qui se reconnaissent.</p><div class="btns"><a class="btn plein" href="services.html#entreprises">Découvrir</a></div></div>
+  <div class="chap" data-i="3"><h2>Les <em>artistes</em></h2><p>Production, arrangement et accompagnement de la création à l’album.</p><div class="btns"><a class="btn plein" href="services.html#artistes">Découvrir</a></div></div>
+  <div class="hint" aria-hidden="true"><span>Fais défiler</span><i></i></div>
+  <div class="strip" aria-hidden="true"></div>
+</div></section>
 
 <div class="marquee" aria-hidden="true"><div>
   <span>Bandes originales</span><span>Identités sonores</span><span>Jingles</span><span>Mixage</span><span>Production musicale</span><span>Sound design</span>
@@ -116,11 +116,13 @@
   </div>
   <div class="btns"><a class="btn" href="services.html">Toutes nos références</a></div>
 </div></section>
-<section class="sec"><div class="wrap"><div class="bande rv">
-  <h2>Un projet en tête ?<br>Parlons-en.</h2>
-  <a class="btn" href="contact.html">Nous contacter</a>
-</div></div></section>
+<a class="suite" href="qui-sommes-nous.html">
+  <span class="suite-cadre"><img src="img/ed1-salle.jpg" alt="" width="1500" height="1000" loading="lazy"></span>
+  <span class="suite-mot" aria-hidden="true"><span style="--k:0">M</span><span style="--k:1">a</span><span style="--k:2">i</span><span style="--k:3">s</span><span style="--k:4">o</span><span style="--k:5">n</span></span>
+  <span class="suite-txt"><small>Piste suivante · 02 / 07</small><b>Qui sommes-nous ? <em>→</em></b></span>
+</a>
 </main>
+<ol class="rail" aria-label="Parcours du site"><li><a href="index.html" aria-current="page"><span>Accueil</span><i></i></a></li><li><a href="qui-sommes-nous.html"><span>Qui sommes-nous ?</span><i></i></a></li><li><a href="services.html"><span>Nos services</span><i></i></a></li><li><a href="projets.html"><span>Nos projets</span><i></i></a></li><li><a href="banque-de-sons.html"><span>Banque de sons</span><i></i></a></li><li><a href="ils-nous-ont-fait-confiance.html"><span>Ils nous font confiance</span><i></i></a></li><li><a href="contact.html"><span>Contact</span><i></i></a></li></ol>
 <footer>
   <div class="wrap">
     <div class="foot-g">
@@ -144,6 +146,12 @@
 <script src="assets/site.js"></script>
 <script src="assets/music.js"></script>
 <script src="assets/piano.js"></script>
+<script src="assets/stage.js"></script>
+<script src="assets/depth.js"></script>
+<script src="assets/scene.js"></script>
+<script src="assets/parcours.js"></script>
+<script src="assets/trajet.js"></script>
+<script src="assets/methode.js"></script>
 
 </body>
 </html>

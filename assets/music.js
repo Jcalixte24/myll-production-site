@@ -3,13 +3,6 @@
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* piste de lecture = progression du défilement */
-  var ph = document.getElementById('playhead');
-  function prog() {
-    var h = document.documentElement.scrollHeight - innerHeight;
-    ph.style.transform = 'scaleX(' + (h > 0 ? Math.min(scrollY / h, 1) : 0) + ')';
-  }
-  addEventListener('scroll', prog, { passive: true }); prog();
-
   /* halo qui suit la souris */
   var glow = document.getElementById('glow');
   if (glow && matchMedia('(pointer:fine)').matches) {
@@ -81,6 +74,13 @@
     btn.setAttribute('aria-label', playing ? 'Couper l’ambiance sonore' : 'Activer l’ambiance sonore');
     if (vinyl) vinyl.classList.toggle('fast', playing);
   });
+
+  window.MYLL_AUDIO = { level: function () {
+    if (!playing || !analyser) return 0;
+    analyser.getByteFrequencyData(data);
+    var s = 0; for (var i = 0; i < 6; i++) s += data[i];
+    return s / 6 / 255;
+  } };
 
   /* ---------- ondes en fond (hero et en-têtes) ---------- */
   var mx = 0.5;

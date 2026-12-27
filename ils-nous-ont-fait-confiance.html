@@ -13,11 +13,11 @@
 <link rel="icon" href="logos/myll-production.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<div id="playhead" aria-hidden="true"></div><div id="glow" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
 <a class="skip" href="#main">Aller au contenu</a>
 <header id="nav">
   <div class="wrap nav-in">
@@ -30,7 +30,14 @@
   </div>
 </header>
 <main id="main">
-<section class="phead img"><img src="img/ed1-salle.jpg" alt="" width="1500" height="1000" fetchpriority="high"><canvas class="wave" aria-hidden="true"></canvas><div class="wrap"><div class="cue rv">Ils nous ont fait confiance</div><h1 class="rv d1">Des partenaires <em>engagés.</em></h1><p class="lead rv d2">Marques, institutions et structures culturelles avec lesquelles nous avons collaboré.</p></div></section>
+<section class="scene"><img class="bg" src="img/ed1-sourires.jpg" alt="" width="1500" height="1000" fetchpriority="high"><div class="mot" aria-hidden="true"><span style="--k:0">M</span><span style="--k:1">e</span><span style="--k:2">r</span><span style="--k:3">c</span><span style="--k:4">i</span></div><img class="fg" src="img/fg-ed1-sourires.webp" alt="" width="1500" height="1000"><div class="voile"></div>
+<div class="wrap">
+  <div class="cue rv">Ils nous ont fait confiance</div>
+  <h1 class="rv d1">Des partenaires <em>engagés.</em></h1>
+  <p class="lead rv d2">Marques, institutions et structures culturelles avec lesquelles nous avons collaboré.</p>
+</div>
+<div class="touches" aria-hidden="true"></div>
+</section>
 
 <section class="sec" style="padding-top:1rem"><div class="wrap">
   <div class="cue rv">Marques et entreprises</div>
@@ -49,7 +56,13 @@
     </div>
   </div>
 </div></section>
+<a class="suite" href="contact.html">
+  <span class="suite-cadre"><img src="img/illman-toure.jpg" alt="" width="1500" height="1000" loading="lazy"></span>
+  <span class="suite-mot" aria-hidden="true"><span style="--k:0">B</span><span style="--k:1">o</span><span style="--k:2">n</span><span style="--k:3">j</span><span style="--k:4">o</span><span style="--k:5">u</span><span style="--k:6">r</span></span>
+  <span class="suite-txt"><small>Piste suivante · 07 / 07</small><b>Contact <em>→</em></b></span>
+</a>
 </main>
+<ol class="rail" aria-label="Parcours du site"><li><a href="index.html"><span>Accueil</span><i></i></a></li><li><a href="qui-sommes-nous.html"><span>Qui sommes-nous ?</span><i></i></a></li><li><a href="services.html"><span>Nos services</span><i></i></a></li><li><a href="projets.html"><span>Nos projets</span><i></i></a></li><li><a href="banque-de-sons.html"><span>Banque de sons</span><i></i></a></li><li><a href="ils-nous-ont-fait-confiance.html" aria-current="page"><span>Ils nous font confiance</span><i></i></a></li><li><a href="contact.html"><span>Contact</span><i></i></a></li></ol>
 <footer>
   <div class="wrap">
     <div class="foot-g">
@@ -73,6 +86,12 @@
 <script src="assets/site.js"></script>
 <script src="assets/music.js"></script>
 <script src="assets/piano.js"></script>
+<script src="assets/stage.js"></script>
+<script src="assets/depth.js"></script>
+<script src="assets/scene.js"></script>
+<script src="assets/parcours.js"></script>
+<script src="assets/trajet.js"></script>
+<script src="assets/methode.js"></script>
 
 </body>
 </html>

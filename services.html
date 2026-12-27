@@ -13,11 +13,11 @@
 <link rel="icon" href="logos/myll-production.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,600;1,800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<div id="playhead" aria-hidden="true"></div><div id="glow" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
 <a class="skip" href="#main">Aller au contenu</a>
 <header id="nav">
   <div class="wrap nav-in">
@@ -30,11 +30,18 @@
   </div>
 </header>
 <main id="main">
-<section class="phead img"><img src="img/illus-projecteur.jpg" alt="" width="1500" height="1000" fetchpriority="high"><canvas class="wave" aria-hidden="true"></canvas><div class="wrap"><div class="cue rv">Nos services</div><h1 class="rv d1">Trois métiers, <em>un même soin.</em></h1><p class="lead rv d2">Que vous réalisiez un film, construisiez une marque ou prépariez un projet musical, nous créons le son qui vous correspond.</p></div></section>
+<section class="scene"><img class="bg" src="img/ed1-expert.jpg" alt="" width="1500" height="1000" fetchpriority="high"><div class="mot" aria-hidden="true"><span style="--k:0">S</span><span style="--k:1">e</span><span style="--k:2">r</span><span style="--k:3">v</span><span style="--k:4">i</span><span style="--k:5">c</span><span style="--k:6">e</span><span style="--k:7">s</span></div><img class="fg" src="img/fg-ed1-expert.webp" alt="" width="1500" height="1000"><div class="voile"></div>
+<div class="wrap">
+  <div class="cue rv">Nos services</div>
+  <h1 class="rv d1">Trois métiers, <em>un même soin.</em></h1>
+  <p class="lead rv d2">Que vous réalisiez un film, construisiez une marque ou prépariez un projet musical, nous créons le son qui vous correspond.</p>
+</div>
+<div class="touches" aria-hidden="true"></div>
+</section>
 
 <section class="sec" style="padding-top:1rem"><div class="wrap svc">
 
-  <div class="split" id="cinema">
+  <div class="split" id="cinema"><span class="ghost" aria-hidden="true">CINÉMA</span>
     <div><svg class="ico" viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="22" width="52" height="32" rx="4"/><path d="M6 22l8-12h10l-8 12M24 22l8-12h10l-8 12M42 22l8-12h8l-8 12"/><path d="M26 32l14 8-14 8z" fill="currentColor"/></svg><div class="cue rv">Canal 01</div><h2 class="rv d1">Cinéma</h2>
       <p class="rv d1">Le son et la musique de vos œuvres, du court au long métrage.</p>
       <ul class="l rv d2"><li>Composition de bande originale</li><li>Mixage final et sound design</li><li>Musique pour publicité et film institutionnel</li></ul>
@@ -43,7 +50,7 @@
     <figure class="media  rv"><img src="img/ed1-projection.jpg" alt="Projection d’un court métrage accompagné en direct à BOMLAAH" width="1500" height="1000" loading="lazy"><figcaption>Ciné-concert BOMLAAH · 13 musiciens en direct</figcaption></figure>
   </div>
 
-  <div class="split rev" id="entreprises">
+  <div class="split rev" id="entreprises"><span class="ghost" aria-hidden="true">MARQUES</span>
     <div><svg class="ico" viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="10" width="48" height="44" rx="8"/><path d="M16 32h4M24 24v16M32 18v28M40 26v12M48 30v4"/></svg><div class="cue rv">Canal 02</div><h2 class="rv d1">Entreprises</h2>
       <p class="rv d1">Un univers sonore qui rend votre marque reconnaissable.</p>
       <ul class="l rv d2"><li>Identité sonore et branding sonore</li><li>Jingles et habillage</li><li>Musique d’événement et de communication</li></ul>
@@ -52,7 +59,7 @@
     <figure class="media  rv"><img src="img/illus-cordes.jpg" alt="Illustration : cordes de piano et ondes sonores" width="1500" height="1000" loading="lazy"><figcaption>Illustration · l’univers sonore d’une marque</figcaption></figure>
   </div>
 
-  <div class="split" id="artistes">
+  <div class="split" id="artistes"><span class="ghost" aria-hidden="true">ARTISTES</span>
     <div><svg class="ico" viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="24" y="6" width="16" height="30" rx="8"/><path d="M14 30c0 10 8 18 18 18s18-8 18-18M32 48v10M22 58h20"/></svg><div class="cue rv">Canal 03</div><h2 class="rv d1">Artistes</h2>
       <p class="rv d1">Un accompagnement de la création à la production.</p>
       <ul class="l rv d2"><li>Production et arrangement</li><li>Direction artistique</li><li>Structuration de projets musicaux</li></ul>
@@ -62,21 +69,24 @@
   </div>
 </div></section>
 
-<section class="sec alt"><div class="wrap">
+<section class="sec alt methode" id="methode"><div class="wrap">
   <div class="cue rv">Notre méthode</div>
   <h2 class="rv d1">De l’idée au <em>master final.</em></h2>
-  <div class="g4">
-    <div class="carte rv"><span class="num">1</span><h3>Écoute</h3><p>Votre besoin, votre public, votre univers.</p></div>
-    <div class="carte rv d1"><span class="num">2</span><h3>Proposition</h3><p>Une direction sonore et un devis clair.</p></div>
-    <div class="carte rv d2"><span class="num">3</span><h3>Création</h3><p>Composition, enregistrement, arrangements.</p></div>
-    <div class="carte rv d3"><span class="num">4</span><h3>Livraison</h3><p>Mixage, master et fichiers prêts à diffuser.</p></div>
-  </div>
+  <div class="bande-son" aria-hidden="true"><span></span></div>
+  <ol class="chaine">
+    <li class="temps"><div class="ecran" aria-hidden="true"><div class="v v-ecoute"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><b></b></div></div><span class="rang" aria-hidden="true">01</span><h3>Écoute</h3><p>Votre besoin, votre public, votre univers.</p></li>
+    <li class="temps"><div class="ecran" aria-hidden="true"><svg class="v v-partition" viewBox="0 0 210 120"><path class="ligne" d="M6 34H204" pathLength="1" style="--i:0"/><path class="ligne" d="M6 48H204" pathLength="1" style="--i:1"/><path class="ligne" d="M6 62H204" pathLength="1" style="--i:2"/><path class="ligne" d="M6 76H204" pathLength="1" style="--i:3"/><path class="ligne" d="M6 90H204" pathLength="1" style="--i:4"/><g class="note" style="--i:0"><ellipse cx="34" cy="62" rx="8" ry="6" transform="rotate(-20 34 62)"/><path d="M41 60V28"/></g><g class="note" style="--i:1"><ellipse cx="68" cy="50" rx="8" ry="6" transform="rotate(-20 68 50)"/><path d="M75 48V16"/></g><g class="note" style="--i:2"><ellipse cx="104" cy="70" rx="8" ry="6" transform="rotate(-20 104 70)"/><path d="M111 68V36"/></g><g class="note" style="--i:3"><ellipse cx="140" cy="42" rx="8" ry="6" transform="rotate(-20 140 42)"/><path d="M147 40V8"/></g><g class="note" style="--i:4"><ellipse cx="176" cy="56" rx="8" ry="6" transform="rotate(-20 176 56)"/><path d="M183 54V22"/></g></svg></div><span class="rang" aria-hidden="true">02</span><h3>Proposition</h3><p>Une direction sonore et un devis clair.</p></li>
+    <li class="temps"><div class="ecran" aria-hidden="true"><div class="v v-eq"><i style="--i:0;--h:35%"></i><i style="--i:1;--h:93%"></i><i style="--i:2;--h:66%"></i><i style="--i:3;--h:76%"></i><i style="--i:4;--h:88%"></i><i style="--i:5;--h:48%"></i><i style="--i:6;--h:95%"></i><i style="--i:7;--h:54%"></i><i style="--i:8;--h:85%"></i><i style="--i:9;--h:81%"></i><i style="--i:10;--h:60%"></i><i style="--i:11;--h:94%"></i><i style="--i:12;--h:41%"></i></div></div><span class="rang" aria-hidden="true">03</span><h3>Création</h3><p>Composition, enregistrement, arrangements.</p></li>
+    <li class="temps"><div class="ecran" aria-hidden="true"><div class="v v-master"><div class="vinyle"><i></i></div><div class="couv"><span>MASTER</span><small>MYLL</small></div></div></div><span class="rang" aria-hidden="true">04</span><h3>Livraison</h3><p>Mixage, master et fichiers prêts à diffuser.</p></li>
+  </ol>
 </div></section>
-<section class="sec"><div class="wrap"><div class="bande rv">
-  <h2>Un projet en tête ?<br>Parlons-en.</h2>
-  <a class="btn" href="contact.html">Nous contacter</a>
-</div></div></section>
+<a class="suite" href="projets.html">
+  <span class="suite-cadre"><img src="img/bomlaah-orchestre.jpg" alt="" width="1500" height="1000" loading="lazy"></span>
+  <span class="suite-mot" aria-hidden="true"><span style="--k:0">P</span><span style="--k:1">r</span><span style="--k:2">o</span><span style="--k:3">j</span><span style="--k:4">e</span><span style="--k:5">t</span><span style="--k:6">s</span></span>
+  <span class="suite-txt"><small>Piste suivante · 04 / 07</small><b>Nos projets <em>→</em></b></span>
+</a>
 </main>
+<ol class="rail" aria-label="Parcours du site"><li><a href="index.html"><span>Accueil</span><i></i></a></li><li><a href="qui-sommes-nous.html"><span>Qui sommes-nous ?</span><i></i></a></li><li><a href="services.html" aria-current="page"><span>Nos services</span><i></i></a></li><li><a href="projets.html"><span>Nos projets</span><i></i></a></li><li><a href="banque-de-sons.html"><span>Banque de sons</span><i></i></a></li><li><a href="ils-nous-ont-fait-confiance.html"><span>Ils nous font confiance</span><i></i></a></li><li><a href="contact.html"><span>Contact</span><i></i></a></li></ol>
 <footer>
   <div class="wrap">
     <div class="foot-g">
@@ -100,6 +110,12 @@
 <script src="assets/site.js"></script>
 <script src="assets/music.js"></script>
 <script src="assets/piano.js"></script>
+<script src="assets/stage.js"></script>
+<script src="assets/depth.js"></script>
+<script src="assets/scene.js"></script>
+<script src="assets/parcours.js"></script>
+<script src="assets/trajet.js"></script>
+<script src="assets/methode.js"></script>
 
 </body>
 </html>
